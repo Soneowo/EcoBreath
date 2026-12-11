@@ -1,0 +1,14 @@
+{
+  "name": "ecobreath-destformer-local",
+  "version": "1.0.0",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "test": "node --test test-latest-result.cjs test-prediction-process.cjs",
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.7.0"
+  },
+  "license": "MIT"
+}

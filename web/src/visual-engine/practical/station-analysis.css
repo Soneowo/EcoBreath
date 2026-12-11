@@ -1,0 +1,34 @@
+.pr-analysis{display:grid;gap:24px;color:var(--bv-ink)}
+.pr-analysis-source{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:16px 0;border-top:1px solid var(--bv-line);border-bottom:1px solid var(--bv-line)}
+.pr-analysis-source strong{font-size:14px;font-weight:500}.pr-analysis-source p{margin:4px 0 0;color:var(--bv-muted);font-size:13px}
+.pr-analysis-source-tag{font-size:12px;color:var(--bv-muted);white-space:nowrap}
+.pr-analysis-pollutants{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:24px}
+.pr-analysis-pollutants button{display:flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:10px 12px;border:1px solid var(--bv-line);border-radius:10px;color:var(--bv-ink);font-size:15px;font-weight:500;background:var(--bv-paper)}
+.pr-analysis-pollutants small{font-size:11px;font-weight:400;white-space:nowrap;color:var(--bv-muted)}
+.pr-analysis-pollutants button[aria-pressed=true]{background:var(--bv-green);border-color:var(--bv-green);color:#fff}
+.pr-analysis-pollutants button[aria-pressed=true] small{color:#fff}
+.pr-analysis-pollutants button:disabled{opacity:.45;cursor:not-allowed}
+.pr-analysis-pollutants button:focus-visible{outline:3px solid var(--bv-focus);outline-offset:3px}
+.pr-analysis-chart,.pr-analysis-directory{background:var(--bv-surface);border:1px solid var(--bv-line);padding:24px;border-radius:16px;min-width:0}
+.pr-analysis :is(header){display:flex;align-items:flex-start;justify-content:space-between;gap:24px;margin-bottom:24px}
+.pr-analysis h2{font-size:22px;line-height:1.5;margin:0;font-weight:600}.pr-analysis header p{color:var(--bv-muted);max-width:60ch;margin:6px 0 0}
+.pr-analysis-controls{display:grid;grid-template-columns:1.15fr 1fr 1fr auto;align-items:end;gap:16px;margin-bottom:20px}
+.pr-analysis-controls label,.pr-analysis-window>span{display:block;font-size:13px;color:var(--bv-muted)}
+.pr-analysis-controls select,.pr-analysis-filter select{width:100%;min-height:44px;padding:10px 12px;margin-top:8px;border:1px solid #bdcabe;border-radius:10px;font:400 14px/1.5 var(--bv-font);background:var(--bv-surface);color:var(--bv-ink)}
+.pr-analysis-window>div{display:flex;gap:4px;padding:3px;background:var(--bv-paper);border-radius:10px;margin-top:8px}
+.pr-analysis-window button{font-size:13px;white-space:nowrap;min-height:38px;border-radius:7px;padding:6px 9px;color:var(--bv-muted)}
+.pr-analysis-window button[aria-pressed=true]{background:var(--bv-green);color:white}
+.pr-analysis-legend{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap;font-size:13px;margin:0 0 8px}.pr-analysis-legend>span{display:flex;align-items:center;gap:8px}.pr-analysis-legend>span:last-child{margin-left:auto;color:var(--bv-muted)}
+.pr-analysis-legend i{display:inline-block;width:18px;height:3px;border-radius:2px}
+.pr-analysis-plot{overflow:auto}.pr-analysis-plot svg{display:block;width:100%;min-width:840px;height:auto}.pr-analysis-plot text{fill:var(--bv-muted);font:14px var(--bv-font)}
+.pr-analysis-table-scroll{overflow:auto;max-height:600px}.pr-analysis table{width:100%;min-width:630px;border-collapse:collapse;font-size:14px;text-align:left}
+.pr-analysis :is(th,td){padding:14px 12px;white-space:nowrap;border-bottom:1px solid var(--bv-line);font-variant-numeric:tabular-nums}
+.pr-analysis thead th{font-size:12px;font-weight:500;color:var(--bv-muted);background:var(--bv-paper);position:sticky;top:0;z-index:1}.pr-analysis tbody th{font-weight:500}.pr-analysis tbody th small{display:block;color:var(--bv-muted);font-size:12px}
+.pr-analysis tbody tr[data-selected=true]{background:#f0f5ef}.pr-analysis-caption{text-align:left;color:var(--bv-muted);font-size:12px;line-height:1.7;padding:12px 0}
+.pr-analysis-filter{display:flex;gap:12px;flex-shrink:0}.pr-analysis-filter>label{display:flex;align-items:center;gap:8px;border:1px solid #bdcabe;border-radius:10px;padding:0 12px;color:var(--bv-muted);max-width:220px}.pr-analysis-filter input{width:100%;min-width:0;height:44px;background:transparent;border:0;font:14px var(--bv-font);color:var(--bv-ink)}.pr-analysis-filter select{margin:0;width:auto}
+.pr-analysis-row-action{display:inline-flex;align-items:center;gap:4px;min-height:36px;padding:6px 10px;border-radius:7px;font-size:13px;color:var(--bv-green)}.pr-analysis-row-action:hover{background:var(--bv-soft)}
+.pr-analysis .pr-analysis-note{font-size:12px;line-height:1.8;color:var(--bv-muted);margin:0}.pr-analysis-notice{font-size:13px;color:var(--bv-green);padding:12px 16px;background:var(--bv-soft);border-radius:10px}.pr-analysis-empty{text-align:center;padding:32px}
+@media(max-width:1150px){.pr-analysis-controls{grid-template-columns:repeat(3,minmax(0,1fr))}.pr-analysis-window{grid-column:1/-1}.pr-analysis-window>div{width:max-content}.pr-analysis-directory>header{flex-direction:column}.pr-analysis-filter{width:100%}.pr-analysis-filter>label{max-width:none;flex:1}}
+@media(max-width:650px){.pr-analysis{gap:16px}.pr-analysis-source{align-items:flex-start;flex-direction:column;gap:12px}.pr-analysis-chart,.pr-analysis-directory{padding:16px}.pr-analysis header{flex-direction:column;gap:16px;margin-bottom:20px}.pr-analysis h2{font-size:20px}.pr-analysis-controls{grid-template-columns:minmax(0,1fr)}.pr-analysis-filter{flex-direction:column}.pr-analysis-legend>span:last-child{margin-left:0}.pr-analysis header>.bv-button{width:100%}}
+@media(max-width:1000px){.pr-analysis-pollutants{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:400px){.pr-analysis-pollutants button{gap:3px;flex-direction:column;padding:8px 6px}}

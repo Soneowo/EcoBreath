@@ -1,0 +1,48 @@
+{
+  "schema_version": "ecobreath-destformer-runtime/1.0",
+  "model_root": "../model_assets",
+  "python_path": "",
+  "model_code_relative": "models/improved_tune44",
+  "dataset_relative": "legacy_datasets",
+  "checkpoint_relative": "runs/other_k5_lr1/legacy_csv/train_ChangZhuTan_s2023_t44_b024c2ee/best.pt",
+  "checkpoint_sha256": "a1f3be8fde8497146e7ba0cee6f214ffc52fb40a1b1a0dd90945041fd8184856",
+  "trusted_files_sha256": {
+    "legacy_datasets/ChangTzeZhu_Cleaned(16).csv": "91a43a63c960688d8c9779d47cf28abec6365acf62047a204eb23fadc4bd250a",
+    "legacy_datasets/ChangTzeZhu_LatLon_aligned.csv": "9ab53ef616761a9239c2284d53f7ec1fea5b83a77fd6520b7c3e4541c9e27fb8",
+    "models/improved_tune44/data_provider/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/improved_tune44/data_provider/legacy_csv_adapter.py": "d2c7c04bc0c0dc97535a67e81a144f2310cd7c266e5080542089380a9651f316",
+    "models/improved_tune44/layers/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/improved_tune44/layers/Embed.py": "1c970e5ab738b7e192e8c9cdd6f3d5eedff59e80b833d8d9fda8f329279f3a2f",
+    "models/improved_tune44/layers/SelfAttention_Family.py": "d3194ca91e414c8cfbc5dc7833803163f3955e88266b07de67f374ba9b02fbb7",
+    "models/improved_tune44/layers/Transformer_EncDec.py": "985c31f4ae187b08afaa9663dc960a40544b2ec33ab55389ceab3930edc1ce02",
+    "models/improved_tune44/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/improved_tune44/model/DiTransformer.py": "7fc38ae59af7a53f4ce8f043ba7b58e9ab8384db1b6b32c6327e7905388d5984",
+    "models/improved_tune44/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "models/improved_tune44/utils/air_schema.py": "07c5ed89c9c294414b1b9351662bb0c0ecd28a920983b66bb3c81c13a30d81fd",
+    "models/improved_tune44/utils/forecast_training.py": "14dcbc7b4099fc8ca2aa5ab0fc8d4142a9cabe6247bb8b775082a79c94af1256",
+    "models/improved_tune44/utils/legacy_air_schema.py": "d228caa1808bca0142a36cc55db48edfd6384bbbf851f7cb083be90f405d0cf7",
+    "models/improved_tune44/utils/masking.py": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+    "models/improved_tune44/utils/metrics.py": "947880f9e5246ecba3c2ddd749f7cfa179fe9833ad4e4bcd2bf755d0acf60dd0",
+    "models/improved_tune44/utils/module_tuning.py": "aacd4cf19383309f1c0848862745d939f3bdbe8713287a7b83142a9ef51ae362",
+    "models/improved_tune44/utils/timefeatures.py": "319b3da2ef15ccae95162b1b4f4a9a0b0da63fa0062a7f6006a06dd567258d85",
+    "models/improved_tune44/utils/tools.py": "345337d1f7863935570c8a35158ea8078565f59985087d0c3749343cd39615d2",
+    "models/improved_tune44/utils/v2_masked.py": "85a26df948b3fcd1747ef72b3bd128d93d17be4ce0a02b61fe2be2a207244062",
+    "models/improved_tune44/utils/v2_reporting.py": "de6927d3b53539e5f0dc353d1b2270300c0032d3ee775752de30aea1e32f4a99",
+    "runs/other_k5_lr1/legacy_csv/train_ChangZhuTan_s2023_t44_b024c2ee/run_config.json": "54c396f96fb998c208bc91c8dd75e991b4fd540d02442e2813405935c91eca08"
+  },
+  "cpu_threads": 2,
+  "map_bounds_wsen": [
+    112.905,
+    27.955,
+    113.11,
+    28.21
+  ],
+  "unit_provenance": "五项污染物按国控浓度通用物理尺度 µg/m³ 解释；旧 CSV 和权重未内嵌单位字段。上传数据必须与配套历史 CSV 同单位、同尺度，程序不自动换算。",
+  "runtime_policy": {
+    "training_allowed": false,
+    "co_supported": false,
+    "original_model_read_only": true,
+    "device": "cpu",
+    "current_installation_verified": false
+  }
+}

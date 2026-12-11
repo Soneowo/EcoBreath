@@ -1,0 +1,2800 @@
+/* V5.1 presentation polish. Scoped to the laboratory; domain and data stay intact. */
+
+.lab-shell .ff-layout,
+.lab-shell .dna-panel,
+.lab-shell .insight-workspace,
+.lab-shell .scout-workspace,
+.lab-shell .explorer-layout {
+  --polish-ink: var(--bv-ink);
+  --polish-muted: var(--bv-muted);
+  --polish-line: var(--bv-line);
+  --polish-soft: var(--bv-paper);
+  --polish-accent: var(--bv-green);
+  color: var(--polish-ink);
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.65;
+  min-width: 0;
+}
+
+.lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) :is(button,select,input) {
+  font-family: var(--bv-font, "Inter", "Segoe UI", "Noto Sans SC", "Microsoft YaHei", "PingFang SC", sans-serif);
+}
+
+.lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) :is(select,input) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.lab-shell :is(.ff-layout,.insight-workspace,.scout-workspace,.explorer-layout) button {
+  transition: transform 180ms ease, background-color 180ms ease, color 180ms ease;
+  touch-action: manipulation;
+}
+
+.lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) :is(p,small) {
+  overflow-wrap: break-word;
+}
+
+.lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) :is(select,input[type=range]) {
+  accent-color: var(--bv-green);
+}
+
+.lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) :is(button,select,input,summary):focus-visible {
+  outline: 3px solid #91cbbd;
+  outline-offset: 4px;
+}
+
+/* FUTURES — a calm control surface around the branching result. */
+
+.lab-shell .ff-layout {
+  --ff-ink: #242b28;
+  --ff-muted: #68736d;
+  --ff-line: #e6ebe7;
+  --ff-teal: #087e70;
+  gap: 28px;
+}
+
+.lab-shell .ff-anchor {
+  padding: 30px 34px;
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  gap: 24px;
+  background: #fff;
+}
+
+.lab-shell .ff-anchor:after {
+  display: none;
+}
+
+.lab-shell .ff-anchor-symbol {
+  width: 60px;
+  height: 60px;
+  border-radius: var(--bv-radius-card, 16px);
+  background: var(--bv-paper);
+}
+
+.lab-shell .ff-anchor-copy h2 {
+  font-size: 26px;
+  line-height: 1.4;
+  letter-spacing: -.6px;
+  margin: 8px 0;
+}
+
+.lab-shell .ff-anchor-copy p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+}
+
+.lab-shell .ff-anchor-meta {
+  gap: 12px;
+}
+
+.lab-shell .ff-anchor-meta small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .ff-eyebrow {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .8px;
+  color: var(--bv-muted);
+}
+
+.lab-shell .ff-source {
+  font-size: var(--bv-text-xs, 12px);
+  border: 0;
+  background: var(--bv-paper);
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 7px 12px;
+}
+
+.lab-shell .ff-main-grid {
+  grid-template-columns: 290px minmax(0,1fr);
+  gap: 28px;
+}
+
+.lab-shell :is(.ff-controls,.ff-tree,.ff-detail,.ff-comparison) {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 28px;
+}
+
+.lab-shell .ff-controls {
+  gap: 24px;
+}
+
+.lab-shell .ff-panel-heading {
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.lab-shell .ff-panel-heading h3 {
+  font-size: 20px;
+  line-height: 1.5;
+  font-weight: 600;
+  letter-spacing: -.3px;
+}
+
+.lab-shell .ff-panel-heading>span {
+  font-size: var(--bv-text-xs, 12px);
+  white-space: normal;
+}
+
+.lab-shell .ff-parent-summary {
+  gap: 10px;
+  border-left: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  background: #f4f7f5;
+  padding: 18px;
+  min-height: 44px;
+  align-content: center;
+}
+
+.lab-shell .ff-parent-summary>span {
+  font-size: var(--bv-text-xs, 12px);
+  min-height: 44px;
+  align-content: center;
+}
+
+.lab-shell .ff-parent-summary strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.7;
+  min-height: 44px;
+  align-content: center;
+}
+
+.lab-shell .ff-parent-summary :is(small,button) {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  min-height: 44px;
+}
+
+.lab-shell .ff-control-label {
+  font-size: var(--bv-text-sm, 14px);
+  gap: 10px;
+}
+
+.lab-shell .ff-control-label select {
+  padding: 13px 14px;
+  min-height: 44px;
+  font-size: var(--bv-text-sm, 14px);
+  border-color: var(--polish-line);
+  border-radius: var(--bv-radius-control, 10px);
+  background: #fafbf9;
+  margin: 0;
+}
+
+.lab-shell .ff-range {
+  gap: 14px;
+}
+
+.lab-shell .ff-range>span {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.lab-shell .ff-range strong {
+  font-size: 16px;
+}
+
+.lab-shell .ff-range input {
+  height: 6px;
+}
+
+.lab-shell .ff-range small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .ff-stress-control {
+  border-top: 1px solid var(--polish-line);
+  padding-top: 24px;
+}
+
+.lab-shell :is(.ff-constraint-note,.ff-limit,.ff-edit-anchor,.ff-methods) {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+}
+
+.lab-shell :is(.ff-primary,.ff-secondary) {
+  min-height: 44px;
+  border-radius: var(--bv-radius-control, 10px);
+  font-size: var(--bv-text-sm, 14px);
+  padding: 12px 19px;
+  gap: 9px;
+}
+
+.lab-shell .ff-primary {
+  background: var(--polish-accent);
+}
+
+.lab-shell .ff-secondary {
+  background: #f2f6f3;
+  border-color: transparent;
+}
+
+.lab-shell :is(.ff-primary,.ff-secondary):hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.lab-shell .ff-workspace {
+  gap: 24px;
+}
+
+.lab-shell .ff-workspace-heading {
+  padding: 5px 3px 0;
+  gap: 24px;
+}
+
+.lab-shell .ff-workspace-heading h2 {
+  font-size: clamp(28px,2.3vw,36px);
+  letter-spacing: -1px;
+  line-height: 1.3;
+  margin: 11px 0 13px;
+  font-weight: 600;
+}
+
+.lab-shell .ff-workspace-heading p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  max-width: 630px;
+}
+
+.lab-shell .ff-node-counter {
+  font-size: 40px;
+  font-weight: 500;
+}
+
+.lab-shell .ff-node-counter small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .ff-notice {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 18px 22px;
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  background: var(--bv-paper);
+  color: var(--bv-ink);
+}
+
+.lab-shell .ff-fork-result {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 22px 25px;
+  gap: 13px;
+}
+
+.lab-shell .ff-fork-result strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+}
+
+.lab-shell .ff-fork-result small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  color: var(--bv-muted);
+  margin-top: 7px;
+}
+
+.lab-shell .ff-result-uncertain {
+  background: var(--bv-paper);
+}
+
+.lab-shell .ff-first-open {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 28px 30px;
+  gap: 27px;
+  background: var(--bv-paper);
+}
+
+.lab-shell .ff-first-open h3 {
+  font-size: 22px;
+  line-height: 1.5;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.lab-shell .ff-first-open p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+}
+
+.lab-shell .ff-branch-cards {
+  grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+  gap: 16px;
+}
+
+.lab-shell .ff-branch-card {
+  border: 1px solid #e3ebe5;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 23px 21px;
+  background: #fff;
+}
+
+.lab-shell .ff-card-pass {
+  border-top: 3px solid #5eaa90;
+  padding-top: 21px;
+}
+
+.lab-shell .ff-card-fog {
+  border-top: 3px dashed #a4b9b0;
+  padding-top: 21px;
+  background: #f9fbfa;
+}
+
+.lab-shell .ff-card-selected {
+  box-shadow: 0 0 0 2px #8dbfae;
+}
+
+.lab-shell .ff-card-top {
+  font-size: 13px;
+  align-items: flex-start;
+}
+
+.lab-shell .ff-small-source {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .4px;
+}
+
+.lab-shell .ff-branch-card h3 {
+  font-size: 17px;
+  line-height: 1.65;
+  font-weight: 600;
+  margin: 17px 0 11px;
+}
+
+.lab-shell .ff-card-time {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+  flex-wrap: wrap;
+}
+
+.lab-shell .ff-card-load {
+  margin-top: 25px;
+  gap: 6px;
+}
+
+.lab-shell .ff-card-load strong {
+  font-size: 36px;
+  font-weight: 500;
+  letter-spacing: -1.3px;
+  color: var(--bv-ink);
+}
+
+.lab-shell .ff-card-load small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .ff-card-change {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .ff-card-cost {
+  font-size: var(--bv-text-xs, 12px);
+  gap: 7px;
+  flex-wrap: wrap;
+  padding-top: 14px;
+  margin-top: 19px;
+}
+
+.lab-shell .ff-verdict {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+  align-items: flex-start;
+  margin-top: 16px !important;
+}
+
+.lab-shell .ff-verdict svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+.lab-shell .ff-card-actions {
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 18px;
+}
+
+.lab-shell .ff-card-actions button {
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+  padding: 7px 0;
+}
+
+.lab-shell .ff-comparison-scroll {
+  margin-top: 20px;
+}
+
+.lab-shell .ff-comparison table {
+  font-size: 13px;
+  min-width: 520px;
+}
+
+.lab-shell .ff-comparison :is(th,td) {
+  padding: 16px 10px;
+  line-height: 1.8;
+}
+
+.lab-shell .ff-comparison :is(caption,tbody th,thead th small) {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .ff-comparison thead th {
+  background: #f5f8f5;
+}
+
+.lab-shell .ff-table-load {
+  font-size: 22px;
+}
+
+.lab-shell .ff-bottom-grid {
+  gap: 28px;
+  grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+}
+
+.lab-shell :is(.ff-text-button,.ff-tree-guide,.ff-empty-inline) {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  min-height: 44px;
+}
+
+.lab-shell .ff-tree-list {
+  gap: 11px;
+  margin-top: 24px;
+}
+
+.lab-shell .ff-tree-node {
+  padding: 15px 14px 15px 18px;
+  border-color: transparent;
+  border-radius: 15px;
+  background: #f6f8f5;
+}
+
+.lab-shell .ff-tree-active {
+  background: #edf6f0;
+  border-color: #b6d4c2;
+}
+
+.lab-shell .ff-tree-node-info {
+  gap: 7px;
+}
+
+.lab-shell .ff-tree-node-info :is(span,small) {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .ff-tree-node-info strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.75;
+}
+
+.lab-shell .ff-tree-node-actions button {
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+}
+
+.lab-shell .ff-detail-place {
+  font-size: 22px;
+  margin-top: 25px !important;
+}
+
+.lab-shell .ff-detail-place small {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.lab-shell .ff-delta {
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 22px;
+  margin-top: 23px;
+  background: #f4f7f2;
+}
+
+.lab-shell .ff-delta>span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .ff-delta p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.9;
+}
+
+.lab-shell .ff-delta small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+}
+
+.lab-shell .ff-selection-reason {
+  font-size: 13px;
+  line-height: 1.85;
+  margin-top: 23px !important;
+}
+
+.lab-shell .ff-evidence-pairs {
+  margin-top: 22px;
+}
+
+.lab-shell .ff-evidence-pairs>span {
+  font-size: 13px;
+  padding: 13px 0;
+}
+
+.lab-shell .ff-detail-actions {
+  gap: 11px;
+  margin-top: 25px;
+}
+
+.lab-shell .ff-detail-actions button {
+  font-size: var(--bv-text-sm, 14px);
+}
+
+.lab-shell .ff-methods {
+  padding-top: 20px;
+  margin-top: 25px;
+}
+
+.lab-shell .ff-methods p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+}
+
+.lab-shell .ff-boundary {
+  padding: 0 5px;
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .ff-empty {
+  padding: 30px;
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+}
+
+.lab-shell .ff-empty h3 {
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.lab-shell .ff-empty p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+}
+
+/* DNA — let the specimen breathe, keep its mapping readable. */
+
+.lab-shell .dna-heading {
+  gap: 28px;
+  margin-bottom: 32px;
+}
+
+.lab-shell .dna-kicker {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .dna-heading h2 {
+  font-size: clamp(28px,2.6vw,38px);
+  line-height: 1.3;
+  font-weight: 600;
+  letter-spacing: -1px;
+  margin: 13px 0 16px;
+}
+
+.lab-shell .dna-heading p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .dna-source {
+  font-size: var(--bv-text-xs, 12px);
+  padding: 9px 14px;
+  border: 0;
+  background: var(--bv-paper);
+}
+
+.lab-shell .dna-main-grid {
+  grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);
+  gap: 36px;
+}
+
+.lab-shell .dna-specimen {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  background: radial-gradient(ellipse at 45% 40%,#ffffff,#eff5f0);
+  padding: 29px 32px 32px;
+}
+
+.lab-shell .dna-specimen-top {
+  font-size: 13px;
+  gap: 18px;
+}
+
+.lab-shell .dna-specimen-top span:last-child {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: 1px;
+}
+
+.lab-shell .dna-specimen .breath-glyph {
+  max-width: 450px;
+  margin: 14px auto 0;
+}
+
+.lab-shell .dna-trend-summary {
+  font-size: var(--bv-text-sm, 14px);
+  color: var(--bv-muted);
+  gap: 10px;
+  min-height: 44px;
+  align-content: center;
+}
+
+.lab-shell .dna-state-note {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  max-width: 400px;
+  color: var(--polish-muted);
+  margin-top: 14px;
+}
+
+.lab-shell .dna-mapping {
+  padding: 12px 0 0;
+}
+
+.lab-shell .dna-mapping-title {
+  margin-bottom: 25px;
+  gap: 16px;
+}
+
+.lab-shell .dna-mapping-title span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .dna-mapping-title strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.lab-shell .dna-channel {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  background: var(--bv-paper);
+  padding: 23px 22px;
+  margin-bottom: 12px;
+  gap: 16px;
+}
+
+.lab-shell .dna-channel-on {
+  background: var(--bv-paper);
+}
+
+.lab-shell .dna-channel strong {
+  font-size: var(--bv-text-base, 15px);
+  line-height: 1.5;
+  margin-bottom: 7px;
+  color: var(--polish-ink);
+}
+
+.lab-shell .dna-channel small {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell :is(.dna-channel,.dna-motion-control) input {
+  width: 18px;
+  height: 18px;
+}
+
+.lab-shell .dna-motion-control {
+  font-size: 13px;
+  padding: 15px 3px 22px;
+  gap: 11px;
+  flex-wrap: wrap;
+}
+
+.lab-shell .dna-motion-control small {
+  font-size: var(--bv-text-xs, 12px);
+  color: var(--polish-muted);
+}
+
+.lab-shell .dna-missing-channels {
+  padding-top: 24px;
+  color: var(--polish-muted);
+}
+
+.lab-shell .dna-missing-channels strong {
+  font-size: var(--bv-text-sm, 14px);
+  color: var(--bv-ink);
+}
+
+.lab-shell .dna-missing-channels p {
+  font-size: var(--bv-text-sm, 14px);
+  margin: 16px 0;
+  gap: 10px;
+}
+
+.lab-shell .dna-missing-channels b {
+  font-size: var(--bv-text-xs, 12px);
+  padding: 5px 8px;
+  border-radius: 7px;
+}
+
+.lab-shell .dna-missing-channels small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin-top: 18px;
+}
+
+.lab-shell .dna-reading {
+  gap: 20px 38px;
+  padding-top: 28px;
+  margin-top: 36px;
+}
+
+.lab-shell .dna-reading span {
+  font-size: var(--bv-text-xs, 12px);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .dna-reading h3 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 12px 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .dna-reading p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .dna-reading .dna-boundary {
+  font-size: var(--bv-text-sm, 14px);
+  color: var(--polish-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .breath-caption {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .8px;
+}
+
+.lab-shell .breath-hour-labels {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .breath-unit {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .stress-fog-label {
+  font-size: var(--bv-text-sm, 14px);
+  padding: 12px 15px;
+  border-radius: var(--bv-radius-control, 10px);
+  line-height: 1.65;
+  min-height: 44px;
+}
+
+.lab-shell .stress-fog-label>span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+/* INSIGHT — one information surface, clear separation between weights and evidence. */
+
+.lab-shell .insight-workspace {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  margin-top: 36px;
+}
+
+.lab-shell .insight-heading {
+  padding: 32px 36px 27px;
+  gap: 24px;
+}
+
+.lab-shell .insight-heading>div>span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .insight-heading h2 {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 14px 0 12px;
+  letter-spacing: -.6px;
+}
+
+.lab-shell .insight-heading p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .insight-heading>b {
+  font-size: var(--bv-text-xs, 12px);
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 9px 13px;
+}
+
+.lab-shell .insight-lens-layout {
+  grid-template-columns: minmax(0,1fr) 350px;
+}
+
+.lab-shell .insight-dimensions {
+  padding: 30px 36px 34px;
+}
+
+.lab-shell .insight-provenance-intro {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin-bottom: 27px;
+}
+
+.lab-shell .insight-weight-list {
+  gap: 10px;
+}
+
+.lab-shell .insight-weight-list>button {
+  padding: 22px 19px;
+  border: 0;
+  border-radius: var(--bv-radius-control, 10px);
+  gap: 17px;
+  background: #f7f9f6;
+  min-height: 44px;
+}
+
+.lab-shell .insight-weight-list>button.insight-selected {
+  background: #eaf4ed;
+}
+
+.lab-shell .insight-dimension-index {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .insight-dimension-body>strong {
+  font-size: var(--bv-text-base, 15px);
+  line-height: 1.5;
+  margin-bottom: 13px;
+}
+
+.lab-shell .insight-weight-track {
+  height: 4px;
+}
+
+.lab-shell .insight-weight-list>button>b {
+  font-size: 30px;
+  width: 62px;
+}
+
+.lab-shell .insight-weight-list>button>b>small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .insight-science-boundary {
+  margin-top: 30px;
+  padding-top: 24px;
+  gap: 12px;
+}
+
+.lab-shell .insight-science-boundary p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .insight-evidence {
+  padding: 26px 30px 32px;
+  border-left-color: #e7ece6;
+  background: #f7f9f5;
+}
+
+.lab-shell .insight-ring {
+  width: 230px;
+  height: 230px;
+  margin-bottom: 22px;
+}
+
+.lab-shell .insight-ring small {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .8px;
+  color: var(--bv-muted);
+}
+
+.lab-shell .insight-ring strong {
+  font-size: 44px;
+}
+
+.lab-shell .insight-ring strong em {
+  font-size: 13px;
+}
+
+.lab-shell .insight-ring span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .insight-selection-copy>span {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: 1.2px;
+}
+
+.lab-shell .insight-selection-copy h3 {
+  font-size: 22px;
+  line-height: 1.5;
+  margin: 12px 0 15px;
+  font-weight: 600;
+}
+
+.lab-shell .insight-selection-copy p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .insight-selection-copy small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  padding: 14px 16px;
+  border-radius: var(--bv-radius-card, 16px);
+  color: var(--bv-muted);
+}
+
+.lab-shell .insight-evidence dl {
+  margin-top: 25px;
+  padding-top: 20px;
+}
+
+.lab-shell .insight-evidence dl>div {
+  padding: 10px 0;
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .insight-evidence dt {
+  width: 76px;
+  white-space: normal;
+  color: var(--bv-muted);
+}
+
+.lab-shell .insight-evidence dd {
+  text-align: left;
+  color: var(--bv-muted);
+}
+
+.lab-shell .insight-empty {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 30px;
+}
+
+.lab-shell .insight-empty h3 {
+  font-size: 22px;
+}
+
+.lab-shell .insight-empty p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+}
+
+.lab-shell .insight-empty>span {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+/* AIRSCOUT — roomy map, concise cards, no competing entry animation. */
+
+.lab-shell .scout-workspace {
+  --scout-line: #e6ebe7;
+  --scout-muted: #68736d;
+  --scout-teal: #087e70;
+  animation: none;
+}
+
+.lab-shell .scout-heading {
+  align-items: flex-start;
+  gap: 32px;
+  margin-bottom: 32px;
+}
+
+.lab-shell .scout-eyebrow {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.65;
+}
+
+.lab-shell :is(.scout-eyebrow,.scout-card-kicker) span {
+  font-size: var(--bv-text-xs, 12px);
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 4px 9px;
+}
+
+.lab-shell .scout-heading h2 {
+  font-size: clamp(30px,2.7vw,40px);
+  font-weight: 600;
+  line-height: 1.25;
+  margin: 15px 0;
+  letter-spacing: -1.2px;
+}
+
+.lab-shell .scout-heading p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .scout-experiment-label {
+  font-size: var(--bv-text-sm, 14px);
+  border: 0;
+  border-radius: var(--bv-radius-control, 10px);
+  padding: 17px 20px;
+  background: var(--bv-paper);
+  min-height: 44px;
+}
+
+.lab-shell .scout-experiment-label small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+  color: var(--polish-muted);
+}
+
+.lab-shell .scout-topbar {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 20px 24px;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.lab-shell .scout-budget {
+  gap: 14px;
+}
+
+.lab-shell .scout-budget>span {
+  font-size: var(--bv-text-sm, 14px);
+}
+
+.lab-shell .scout-budget>small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+  color: var(--polish-muted);
+}
+
+.lab-shell .scout-budget>div {
+  gap: 4px;
+  padding: 4px;
+  border-radius: var(--bv-radius-card, 16px);
+}
+
+.lab-shell .scout-budget button {
+  min-height: 44px;
+  border-radius: var(--bv-radius-control, 10px);
+  padding: 5px 17px;
+  font-size: 17px;
+}
+
+.lab-shell .scout-budget button small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-budget button.scout-active {
+  box-shadow: none;
+}
+
+.lab-shell .scout-stepper {
+  gap: 7px;
+}
+
+.lab-shell .scout-stepper>span {
+  width: 28px;
+  height: 28px;
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-stepper>b {
+  font-size: 13px;
+}
+
+.lab-shell .scout-tools {
+  gap: 8px;
+}
+
+.lab-shell .scout-tools button {
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+  border: 0;
+  border-radius: var(--bv-radius-control, 10px);
+  background: var(--bv-paper);
+  padding: 9px 13px;
+  gap: 7px;
+}
+
+.lab-shell .scout-body {
+  grid-template-columns: minmax(0,1fr) 335px;
+  gap: 26px;
+}
+
+.lab-shell .scout-field {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+}
+
+.lab-shell .scout-map-caption {
+  padding: 27px 28px 3px;
+  gap: 20px;
+}
+
+.lab-shell .scout-map-caption>div:first-child>span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-map-caption strong {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 10px 0;
+}
+
+.lab-shell .scout-map-caption small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .scout-layer-toggles {
+  gap: 7px;
+}
+
+.lab-shell .scout-layer-toggles button {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.5;
+  padding: 8px 11px;
+  border-color: transparent;
+  border-radius: var(--bv-radius-control, 10px);
+  background: var(--bv-paper);
+  min-height: 44px;
+}
+
+.lab-shell .scout-layer-toggles button.scout-on {
+  border-color: transparent;
+  background: var(--bv-paper);
+}
+
+.lab-shell .scout-map-legend {
+  gap: 16px;
+  font-size: var(--bv-text-xs, 12px);
+  padding: 8px 24px 16px;
+}
+
+.lab-shell .scout-map-note {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  padding: 0 28px 24px;
+}
+
+.lab-shell .scout-metrics {
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.lab-shell .scout-metrics>div {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 26px;
+}
+
+.lab-shell .scout-metrics small {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-metrics strong {
+  font-size: 42px;
+  font-weight: 600;
+  margin-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-metrics em {
+  font-size: var(--bv-text-sm, 14px);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-metrics p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin: 12px 0 17px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-metrics b {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+  flex-wrap: wrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-recommendations {
+  gap: 20px;
+}
+
+.lab-shell .scout-next-card {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 28px;
+  box-shadow: none;
+  background: var(--bv-paper);
+}
+
+.lab-shell .scout-card-kicker {
+  font-size: var(--bv-text-xs, 12px);
+  gap: 8px;
+  margin-bottom: 30px;
+  letter-spacing: .7px;
+  flex-wrap: wrap;
+}
+
+.lab-shell .scout-node-number {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-next-card h3 {
+  font-size: 28px;
+  line-height: 1.35;
+  margin: 11px 0 14px;
+}
+
+.lab-shell .scout-coordinate {
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .1px;
+  color: var(--polish-muted);
+}
+
+.lab-shell .scout-gain {
+  padding: 25px 0 21px;
+  gap: 14px;
+}
+
+.lab-shell .scout-gain small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.65;
+}
+
+.lab-shell .scout-gain strong {
+  font-size: 40px;
+  font-weight: 600;
+  margin-top: 9px;
+}
+
+.lab-shell .scout-next-reason {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  margin-bottom: 24px;
+  color: var(--bv-muted);
+}
+
+.lab-shell .scout-score-details {
+  padding-top: 20px;
+}
+
+.lab-shell .scout-score-details summary {
+  font-size: 13px;
+  line-height: 1.7;
+  min-height: 44px;
+  align-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-score-details summary span {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+  margin-top: 10px;
+  overflow-wrap: anywhere;
+  min-height: 44px;
+  align-content: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-score-row {
+  padding: 13px 0;
+}
+
+.lab-shell .scout-score-row>div:first-child {
+  font-size: var(--bv-text-xs, 12px);
+  gap: 10px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-score-row b {
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-score-track {
+  height: 4px;
+  margin: 10px 0 9px;
+}
+
+.lab-shell .scout-score-row small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .scout-deploy {
+  font-size: var(--bv-text-sm, 14px) !important;
+  min-height: 44px;
+  padding: 14px 19px;
+  border-radius: var(--bv-radius-control, 10px);
+  margin-top: 27px;
+}
+
+.lab-shell .scout-deploy:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.lab-shell .scout-view {
+  font-size: var(--bv-text-sm, 14px) !important;
+  line-height: 1.8;
+  min-height: 44px;
+  padding-top: 15px;
+}
+
+.lab-shell .scout-complete h3 {
+  font-size: 25px;
+}
+
+.lab-shell .scout-complete p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+}
+
+.lab-shell .scout-complete>strong {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-block: 20px;
+}
+
+.lab-shell .scout-complete>button {
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+  border-radius: var(--bv-radius-control, 10px);
+  padding: 12px 17px;
+}
+
+.lab-shell :is(.scout-ranking,.scout-history,.scout-inspector) {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 24px;
+}
+
+.lab-shell :is(.scout-ranking,.scout-history,.scout-inspector) h4 {
+  font-size: var(--bv-text-base, 15px);
+  line-height: 1.5;
+}
+
+.lab-shell .scout-ranking>div>span {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-ranking>button {
+  border-radius: var(--bv-radius-control, 10px);
+  padding: 15px 10px;
+  gap: 13px;
+  min-height: 44px;
+}
+
+.lab-shell .scout-ranking>button i {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-ranking>button strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.6;
+  white-space: normal;
+}
+
+.lab-shell .scout-ranking>button small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+  margin-top: 6px;
+}
+
+.lab-shell .scout-ranking>button b {
+  font-size: 16px;
+}
+
+.lab-shell .scout-ranking>p {
+  font-size: var(--bv-text-sm, 14px);
+}
+
+.lab-shell .scout-inspector h4>span {
+  font-size: var(--bv-text-xs, 12px);
+  float: none;
+  display: block;
+  margin-top: 7px;
+}
+
+.lab-shell .scout-inspector>p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  margin: 14px 0 18px;
+}
+
+.lab-shell .scout-inspector>button {
+  font-size: var(--bv-text-sm, 14px);
+  padding: 13px 15px;
+  border-radius: var(--bv-radius-control, 10px);
+  gap: 10px;
+  min-height: 44px;
+}
+
+.lab-shell .scout-history li {
+  font-size: 13px;
+  line-height: 1.8;
+  padding: 10px 0;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.lab-shell .scout-history li small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .scout-boundary-note {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 23px 28px;
+  background: var(--bv-paper);
+  margin-top: 28px;
+}
+
+.lab-shell .scout-boundary-note strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+}
+
+.lab-shell .scout-boundary-note p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin-top: 10px;
+}
+
+/* CHOICE — more generous type and spacing for a dense decision tool. */
+
+.lab-shell .explorer-layout {
+  grid-template-columns: 300px minmax(0,1fr);
+  gap: 28px;
+}
+
+.lab-shell .explorer-layout .content-panel {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 30px;
+  box-shadow: none;
+}
+
+.lab-shell .explorer-controls {
+  position: static;
+}
+
+.lab-shell .explorer-layout .eyebrow {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+}
+
+.lab-shell .explorer-layout .section-title {
+  gap: 18px;
+  align-items: flex-start;
+}
+
+.lab-shell .explorer-layout .section-title h2 {
+  font-size: 24px;
+  line-height: 1.5;
+  margin: 13px 0 8px;
+  font-weight: 600;
+  letter-spacing: -.5px;
+}
+
+.lab-shell .explorer-controls>p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin-bottom: 27px;
+}
+
+.lab-shell :is(.explorer-controls>label,.explorer-time-fields label) {
+  font-size: var(--bv-text-sm, 14px);
+  gap: 11px;
+  margin-top: 23px;
+}
+
+.lab-shell .explorer-controls select {
+  padding: 13px;
+  min-height: 44px;
+  font-size: var(--bv-text-sm, 14px);
+  border-radius: var(--bv-radius-control, 10px);
+  background: #fafbf9;
+  border-color: var(--polish-line);
+  margin-top: 0;
+}
+
+.lab-shell .explorer-time-fields {
+  grid-template-columns: minmax(0,1.2fr) minmax(0,1fr);
+  gap: 12px;
+}
+
+.lab-shell .constraint-presets {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 8px;
+  margin: 27px 0 6px;
+  padding-top: 23px;
+}
+
+.lab-shell .constraint-presets button {
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: var(--bv-radius-control, 10px);
+  background: var(--bv-paper);
+}
+
+.lab-shell .explorer-layout .range-label {
+  margin: 27px 0;
+}
+
+.lab-shell .explorer-layout .range-label>span {
+  font-size: var(--bv-text-sm, 14px);
+  gap: 8px;
+  align-items: center;
+}
+
+.lab-shell .explorer-layout .range-label strong {
+  font-size: 24px;
+}
+
+.lab-shell .explorer-layout .range-label strong small {
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.lab-shell .explorer-layout .range-label>small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .explorer-layout .range-label input {
+  height: 6px;
+  margin-block: 20px 10px;
+}
+
+.lab-shell .explorer-clock {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 17px;
+  font-size: 13px;
+  gap: 12px;
+  margin-top: 29px;
+}
+
+.lab-shell .explorer-clock small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.8;
+}
+
+.lab-shell .explorer-intro {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 32px 36px;
+  gap: 30px;
+  background: var(--bv-paper);
+}
+
+.lab-shell .explorer-intro h2 {
+  font-size: 28px;
+  line-height: 1.4;
+  font-weight: 600;
+  margin: 15px 0;
+  letter-spacing: -.6px;
+}
+
+.lab-shell .explorer-intro p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.8;
+  color: var(--polish-muted);
+}
+
+.lab-shell .explorer-intro-icon {
+  border: 0;
+  box-shadow: none;
+  background: #ffffffb0;
+  width: 76px;
+  height: 76px;
+}
+
+.lab-shell .explorer-metrics {
+  margin: 24px 0;
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  background: var(--bv-paper);
+  gap: 1px;
+}
+
+.lab-shell .explorer-metrics>div {
+  padding: 26px 23px;
+}
+
+.lab-shell .explorer-metrics span {
+  font-size: 13px;
+  line-height: 1.75;
+  color: var(--polish-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .explorer-metrics strong {
+  font-size: 36px;
+  margin-top: 14px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .explorer-metrics small {
+  font-size: var(--bv-text-xs, 12px);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .explorer-layout .chip {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.7;
+  white-space: normal;
+  background: var(--bv-paper);
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 8px 12px;
+  border: 0;
+}
+
+.lab-shell .tradeoff-legend {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.75;
+  gap: 18px;
+  margin-block: 20px 12px;
+  flex-wrap: wrap;
+}
+
+.lab-shell .tradeoff-chart {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+}
+
+.lab-shell .tradeoff-chart text {
+  font-size: 13px;
+  fill: var(--bv-muted);
+}
+
+.lab-shell .tradeoff-chart :is(.axis-caption,.baseline-label) {
+  font-size: var(--bv-text-sm, 14px);
+}
+
+.lab-shell .chart-explanation {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+  margin-top: 14px;
+}
+
+.lab-shell .explorer-bottom {
+  gap: 25px;
+  margin-top: 26px;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.08fr);
+}
+
+.lab-shell .robust-filter {
+  font-size: 13px;
+  line-height: 1.8;
+  gap: 10px;
+  margin: 16px 0 22px;
+}
+
+.lab-shell .robust-filter input {
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+
+.lab-shell .candidate-list {
+  max-height: 470px;
+}
+
+.lab-shell .candidate-list>button {
+  padding: 17px 13px;
+  border-radius: var(--bv-radius-control, 10px);
+  gap: 14px;
+  background: transparent;
+  min-height: 44px;
+}
+
+.lab-shell .candidate-list>button>span:first-child {
+  min-width: 0;
+  flex: 1;
+}
+
+.lab-shell .candidate-list strong {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.65;
+}
+
+.lab-shell .candidate-list small {
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.75;
+  margin-top: 8px;
+  color: var(--polish-muted);
+}
+
+.lab-shell .candidate-score b {
+  font-size: 20px;
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .candidate-score small {
+  font-size: var(--bv-text-xs, 12px);
+  font-variant-numeric: tabular-nums;
+}
+
+.lab-shell .stress-method {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .stress-bars {
+  margin-block: 25px;
+}
+
+.lab-shell .stress-bars>div {
+  margin-top: 23px;
+  gap: 12px;
+}
+
+.lab-shell .stress-bars span {
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.lab-shell .stress-bars i {
+  height: 9px;
+  border-radius: 6px;
+}
+
+.lab-shell .stress-bars b {
+  font-size: 19px;
+}
+
+.lab-shell .stress-verdict {
+  border: 0;
+  border-radius: var(--bv-radius-card, 16px);
+  padding: 21px;
+  gap: 12px;
+  background: var(--bv-paper);
+}
+
+.lab-shell .stress-verdict.caution {
+  border: 0;
+  background: #f5f2e5;
+}
+
+.lab-shell .stress-verdict strong {
+  font-size: var(--bv-text-base, 15px);
+  line-height: 1.7;
+}
+
+.lab-shell .stress-verdict p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  margin-top: 10px;
+}
+
+.lab-shell .selected-decision {
+  padding-top: 25px;
+}
+
+.lab-shell .selected-decision>strong {
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.lab-shell .selected-decision>span {
+  font-size: 13px;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+
+.lab-shell .selected-decision>div {
+  margin-top: 23px;
+  gap: 11px;
+  flex-wrap: wrap;
+}
+
+.lab-shell .selected-decision button {
+  border-radius: var(--bv-radius-control, 10px);
+  min-height: 44px;
+  font-size: var(--bv-text-sm, 14px);
+  padding: 12px 16px;
+  gap: 8px;
+}
+
+.lab-shell .selected-decision button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.lab-shell .stress-panel .science-note {
+  margin-top: 26px;
+  padding-top: 23px;
+}
+
+.lab-shell .stress-panel .science-note p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .explorer-empty {
+  padding: 35px 20px;
+}
+
+.lab-shell .explorer-empty h3 {
+  font-size: 19px;
+  line-height: 1.6;
+}
+
+.lab-shell :is(.explorer-empty p,.stress-empty) {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+.lab-shell .exploration-method {
+  padding-top: 25px;
+  margin-top: 30px;
+}
+
+.lab-shell .exploration-method summary {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  min-height: 44px;
+  align-content: center;
+}
+
+.lab-shell .exploration-method p {
+  font-size: var(--bv-text-sm, 14px);
+  line-height: 1.85;
+  color: var(--polish-muted);
+}
+
+/* Tablet: keep computation space wider than its control surface. */
+
+@media (max-width:1100px) {
+  .lab-shell .ff-main-grid,.lab-shell .explorer-layout {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .ff-controls {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 24px 30px;
+  }
+
+  .lab-shell .ff-controls>:is(.ff-panel-heading,.ff-parent-summary,.ff-open,.ff-edit-anchor,.ff-constraint-note,.ff-limit) {
+    grid-column: 1/-1;
+  }
+
+  .lab-shell .ff-stress-control {
+    border-top: 0;
+    padding-top: 0;
+  }
+
+  .lab-shell .ff-bottom-grid {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  }
+
+  .lab-shell .ff-branch-cards {
+    grid-template-columns: repeat(auto-fit,minmax(205px,1fr));
+  }
+
+  .lab-shell .scout-body {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .scout-recommendations {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+    gap: 22px;
+    align-items: start;
+  }
+
+  .lab-shell .scout-next-card {
+    grid-row: span 2;
+  }
+
+  .lab-shell .scout-map-caption {
+    gap: 22px;
+  }
+
+  .lab-shell .explorer-controls {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 0 30px;
+  }
+
+  .lab-shell .explorer-controls>:is(.section-title,p,.constraint-presets,.explorer-clock),.lab-shell .explorer-time-fields {
+    grid-column: 1/-1;
+  }
+
+  .lab-shell .explorer-bottom {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  }
+
+  .lab-shell .insight-lens-layout {
+    grid-template-columns: minmax(0,1fr) 320px;
+  }
+}
+
+@media (max-width:850px) {
+  .lab-shell .ff-bottom-grid,.lab-shell .dna-main-grid,.lab-shell .explorer-bottom {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .ff-anchor {
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .ff-anchor-copy {
+    flex: 1 1 230px;
+  }
+
+  .lab-shell .ff-anchor-meta {
+    max-width: none;
+    flex: 1 1 100%;
+    text-align: left;
+    padding-left: 84px;
+  }
+
+  .lab-shell .ff-anchor-meta .ff-source {
+    justify-self: start;
+  }
+
+  .lab-shell .ff-anchor-meta br {
+    display: none;
+  }
+
+  .lab-shell .ff-workspace-heading h2 {
+    font-size: 30px;
+  }
+
+  .lab-shell .dna-main-grid {
+    gap: 30px;
+  }
+
+  .lab-shell .dna-specimen .breath-glyph {
+    max-width: 420px;
+  }
+
+  .lab-shell .dna-reading {
+    grid-template-columns: minmax(0,1fr);
+    gap: 18px;
+  }
+
+  .lab-shell .dna-reading .dna-boundary {
+    grid-column: 1;
+  }
+
+  .lab-shell .insight-lens-layout {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .insight-evidence {
+    display: grid;
+    grid-template-columns: 230px minmax(0,1fr);
+    gap: 22px 28px;
+    align-items: center;
+    border: 0;
+    border-top: 1px solid #e7ece6;
+  }
+
+  .lab-shell .insight-ring {
+    margin: 0;
+  }
+
+  .lab-shell .insight-evidence dl {
+    grid-column: 1/-1;
+    margin-top: 0;
+  }
+
+  .lab-shell .scout-map-caption {
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .scout-layer-toggles {
+    justify-content: flex-start;
+    flex-direction: row;
+  }
+
+  .lab-shell .explorer-metrics {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+}
+
+/* Phone: readable copy and proper touch targets take priority over card density. */
+
+@media (max-width:600px) {
+  .lab-shell .ff-layout {
+    gap: 24px;
+  }
+
+  .lab-shell .ff-anchor {
+    display: grid;
+    grid-template-columns: 44px minmax(0,1fr);
+    gap: 16px;
+    padding: 24px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .ff-anchor-symbol {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .ff-anchor-copy h2 {
+    font-size: 22px;
+    line-height: 1.45;
+    margin-block: 10px;
+  }
+
+  .lab-shell .ff-anchor-copy p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-anchor-meta {
+    grid-column: 1/-1;
+    padding-left: 0;
+    gap: 11px;
+  }
+
+  .lab-shell .ff-eyebrow {
+    font-size: var(--bv-text-xs, 12px);
+    letter-spacing: .8px;
+  }
+
+  .lab-shell .ff-anchor-meta small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell :is(.ff-controls,.ff-tree,.ff-detail,.ff-comparison) {
+    padding: 24px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .ff-controls {
+    grid-template-columns: minmax(0,1fr);
+    gap: 24px;
+  }
+
+  .lab-shell .ff-controls>* {
+    grid-column: 1 !important;
+  }
+
+  .lab-shell .ff-stress-control {
+    padding-top: 22px;
+    border-top: 1px solid var(--polish-line);
+  }
+
+  .lab-shell .ff-panel-heading {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .lab-shell .ff-panel-heading h3 {
+    font-size: 20px;
+  }
+
+  .lab-shell .ff-workspace-heading {
+    align-items: flex-start;
+    gap: 13px;
+  }
+
+  .lab-shell .ff-workspace-heading h2 {
+    font-size: 27px;
+    line-height: 1.4;
+  }
+
+  .lab-shell .ff-workspace-heading p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-node-counter {
+    font-size: 32px;
+  }
+
+  .lab-shell .ff-node-counter small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .ff-first-open {
+    padding: 24px;
+    display: block;
+  }
+
+  .lab-shell .ff-mini-orbit {
+    margin: 0 0 16px;
+  }
+
+  .lab-shell .ff-first-open h3 {
+    font-size: 21px;
+  }
+
+  .lab-shell .ff-first-open p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-branch-cards {
+    grid-template-columns: minmax(0,1fr);
+    gap: 16px;
+  }
+
+  .lab-shell .ff-branch-card {
+    padding: 25px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .ff-card-pass,.lab-shell .ff-card-fog {
+    padding-top: 23px;
+  }
+
+  .lab-shell .ff-branch-card h3 {
+    font-size: 19px;
+    margin-block: 17px 12px;
+  }
+
+  .lab-shell .ff-card-load strong {
+    font-size: 40px;
+  }
+
+  .lab-shell .ff-card-top {
+    font-size: 13px;
+  }
+
+  .lab-shell .ff-small-source {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .ff-card-actions {
+    gap: 18px;
+  }
+
+  .lab-shell .ff-card-actions button {
+    font-size: var(--bv-text-sm, 14px);
+    min-height: 44px;
+  }
+
+  .lab-shell .ff-fork-result {
+    padding: 22px;
+  }
+
+  .lab-shell .ff-fork-result strong {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-fork-result small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .ff-tree-node {
+    margin-left: calc(var(--ff-depth) * 7px);
+    padding: 14px;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .lab-shell .ff-tree-node-info {
+    flex-basis: 100%;
+  }
+
+  .lab-shell .ff-tree-node-info strong {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-tree-node-actions {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .ff-tree-node-actions button {
+    font-size: var(--bv-text-sm, 14px);
+    padding: 4px 0;
+    text-align: left;
+    min-height: 44px;
+  }
+
+  .lab-shell .ff-evidence-pairs>span {
+    flex-wrap: wrap;
+    gap: 5px;
+    font-size: 13px;
+  }
+
+  .lab-shell .ff-evidence-pairs strong {
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .lab-shell .ff-detail-actions {
+    flex-direction: column;
+  }
+
+  .lab-shell .ff-detail-actions button {
+    flex: auto;
+    width: 100%;
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .ff-delta {
+    padding: 20px;
+  }
+
+  .lab-shell .ff-comparison table {
+    min-width: 500px;
+  }
+
+  .lab-shell .ff-boundary {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .dna-heading {
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+
+  .lab-shell .dna-heading h2 {
+    font-size: 28px;
+  }
+
+  .lab-shell .dna-heading p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .dna-source {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .dna-specimen {
+    padding: 24px 21px 28px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .dna-specimen-top {
+    flex-wrap: wrap;
+    font-size: 13px;
+    gap: 8px;
+  }
+
+  .lab-shell .dna-specimen-top span:last-child {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .dna-specimen .breath-glyph {
+    max-width: 350px;
+  }
+
+  .lab-shell .dna-channel {
+    padding: 22px 18px;
+    gap: 12px;
+  }
+
+  .lab-shell .dna-channel strong {
+    font-size: var(--bv-text-base, 15px);
+  }
+
+  .lab-shell .dna-channel small {
+    font-size: 13px;
+  }
+
+  .lab-shell .dna-mapping-title {
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .lab-shell .dna-motion-control small {
+    font-size: var(--bv-text-xs, 12px);
+    margin-left: 28px;
+  }
+
+  .lab-shell .dna-missing-channels p {
+    flex-wrap: wrap;
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .dna-missing-channels p>span {
+    flex-basis: 65%;
+  }
+
+  .lab-shell .dna-reading h3 {
+    font-size: 22px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .dna-reading p {
+    font-size: var(--bv-text-sm, 14px);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .insight-workspace {
+    border-radius: var(--bv-radius-card, 16px);
+    margin-top: 30px;
+  }
+
+  .lab-shell .insight-heading {
+    padding: 26px 24px;
+    gap: 17px;
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .insight-heading h2 {
+    font-size: 24px;
+  }
+
+  .lab-shell .insight-heading>div>span {
+    font-size: var(--bv-text-xs, 12px);
+    letter-spacing: .8px;
+  }
+
+  .lab-shell .insight-heading p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .insight-heading>b {
+    font-size: var(--bv-text-xs, 12px);
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .lab-shell .insight-dimensions {
+    padding: 26px 24px;
+  }
+
+  .lab-shell .insight-provenance-intro {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .insight-weight-list>button {
+    padding: 20px 15px;
+    gap: 12px;
+    min-height: 44px;
+  }
+
+  .lab-shell .insight-dimension-body>strong {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .insight-dimension-index {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .insight-weight-list>button>b {
+    font-size: 28px;
+    width: 50px;
+  }
+
+  .lab-shell .insight-weight-list>button>svg {
+    width: 13px;
+    flex: none;
+  }
+
+  .lab-shell .insight-science-boundary p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .insight-evidence {
+    display: block;
+    padding: 28px 24px;
+  }
+
+  .lab-shell .insight-ring {
+    margin: 0 auto 27px;
+    width: 230px;
+    height: 230px;
+  }
+
+  .lab-shell .insight-selection-copy p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .insight-evidence dl {
+    margin-top: 26px;
+  }
+
+  .lab-shell .scout-heading {
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+  }
+
+  .lab-shell .scout-heading h2 {
+    font-size: 31px;
+  }
+
+  .lab-shell .scout-heading p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .scout-eyebrow {
+    font-size: var(--bv-text-xs, 12px);
+    letter-spacing: .8px;
+  }
+
+  .lab-shell .scout-experiment-label {
+    font-size: var(--bv-text-sm, 14px);
+    padding: 14px 18px;
+    border-radius: var(--bv-radius-control, 10px);
+    min-height: 44px;
+  }
+
+  .lab-shell .scout-experiment-label small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .scout-topbar {
+    padding: 22px;
+    border-radius: var(--bv-radius-card, 16px);
+    gap: 19px;
+  }
+
+  .lab-shell .scout-budget {
+    gap: 14px;
+  }
+
+  .lab-shell .scout-budget>span {
+    flex-basis: 100%;
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .scout-budget button {
+    font-size: 17px;
+    padding: 6px 18px;
+    min-height: 44px;
+  }
+
+  .lab-shell .scout-stepper {
+    margin-left: 0;
+    flex-wrap: wrap;
+    gap: 7px;
+  }
+
+  .lab-shell .scout-stepper>span {
+    width: 26px;
+    height: 26px;
+  }
+
+  .lab-shell .scout-tools {
+    margin-left: 0;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .scout-tools button {
+    font-size: var(--bv-text-sm, 14px);
+    padding: 10px 13px;
+    min-height: 44px;
+  }
+
+  .lab-shell .scout-field {
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .scout-map-caption {
+    padding: 25px 23px 8px;
+    gap: 17px;
+  }
+
+  .lab-shell .scout-map-caption strong {
+    font-size: 20px;
+  }
+
+  .lab-shell .scout-map-caption>div:first-child>span {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .scout-map-caption small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .scout-layer-toggles {
+    flex-direction: row;
+    gap: 7px;
+  }
+
+  .lab-shell .scout-layer-toggles button {
+    font-size: var(--bv-text-sm, 14px);
+    padding: 8px 10px;
+    min-height: 44px;
+  }
+
+  .lab-shell .scout-constellation {
+    min-height: 0;
+    max-height: 510px;
+  }
+
+  .lab-shell .scout-map-legend {
+    font-size: var(--bv-text-xs, 12px);
+    gap: 12px;
+    padding: 10px 20px 17px;
+  }
+
+  .lab-shell .scout-map-note {
+    font-size: var(--bv-text-xs, 12px);
+    padding: 0 23px 25px;
+  }
+
+  .lab-shell .scout-metrics {
+    gap: 13px;
+    margin-top: 17px;
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .scout-metrics>div {
+    padding: 24px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .scout-metrics strong {
+    font-size: 42px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .scout-metrics small {
+    font-size: 13px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .scout-metrics p {
+    font-size: var(--bv-text-sm, 14px);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .scout-metrics b {
+    font-size: var(--bv-text-xs, 12px);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .scout-recommendations {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .lab-shell .scout-recommendations>div {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .lab-shell .scout-next-card {
+    padding: 26px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .scout-card-kicker {
+    font-size: var(--bv-text-xs, 12px);
+    margin-bottom: 27px;
+  }
+
+  .lab-shell .scout-next-card h3 {
+    font-size: 28px;
+  }
+
+  .lab-shell .scout-boundary-note {
+    padding: 23px;
+  }
+
+  .lab-shell .scout-boundary-note strong {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .scout-boundary-note p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .explorer-layout {
+    gap: 25px;
+  }
+
+  .lab-shell .explorer-layout .content-panel {
+    padding: 25px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .explorer-controls {
+    display: block;
+  }
+
+  .lab-shell .explorer-layout .section-title {
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .lab-shell .explorer-layout .section-title h2 {
+    font-size: 23px;
+    line-height: 1.5;
+  }
+
+  .lab-shell .explorer-time-fields {
+    grid-template-columns: minmax(0,1fr);
+  }
+
+  .lab-shell .explorer-controls>label {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .explorer-intro {
+    padding: 28px 25px;
+    border-radius: var(--bv-radius-card, 16px);
+  }
+
+  .lab-shell .explorer-intro h2 {
+    font-size: 26px;
+  }
+
+  .lab-shell .explorer-intro p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .explorer-intro-icon {
+    display: none;
+  }
+
+  .lab-shell .explorer-metrics {
+    border-radius: var(--bv-radius-card, 16px);
+    margin: 21px 0;
+  }
+
+  .lab-shell .explorer-metrics>div {
+    padding: 22px 18px;
+  }
+
+  .lab-shell .explorer-metrics span {
+    font-size: var(--bv-text-xs, 12px);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .explorer-metrics strong {
+    font-size: 31px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .tradeoff-panel .chip {
+    display: inline-flex;
+  }
+
+  .lab-shell .tradeoff-legend {
+    font-size: var(--bv-text-xs, 12px);
+    gap: 13px;
+  }
+
+  .lab-shell .tradeoff-chart text,.lab-shell .tradeoff-chart :is(.axis-caption,.baseline-label) {
+    font-size: 17px;
+  }
+
+  .lab-shell .chart-explanation {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .candidate-list {
+    max-height: 440px;
+  }
+
+  .lab-shell .candidate-list>button {
+    padding: 16px 10px;
+    flex-wrap: wrap;
+    gap: 11px;
+    min-height: 44px;
+  }
+
+  .lab-shell .candidate-list>button>span:first-child {
+    flex-basis: 100%;
+  }
+
+  .lab-shell .candidate-list strong {
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .candidate-list small {
+    font-size: var(--bv-text-xs, 12px);
+  }
+
+  .lab-shell .candidate-score {
+    text-align: left;
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+
+  .lab-shell .candidate-score small {
+    font-size: var(--bv-text-xs, 12px);
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .candidate-score b {
+    font-size: 20px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .lab-shell .selected-decision>div {
+    flex-direction: column;
+  }
+
+  .lab-shell .selected-decision button {
+    width: 100%;
+    font-size: var(--bv-text-sm, 14px);
+  }
+
+  .lab-shell .exploration-method p {
+    font-size: var(--bv-text-sm, 14px);
+  }
+}
+
+@media (hover:none) {
+  .lab-shell :is(.ff-primary,.ff-secondary,.scout-deploy,.selected-decision button):hover:not(:disabled) {
+    transform: none;
+  }
+}
+
+.lab-reduced :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) *,.reduce-motion :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) * {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .lab-shell :is(.ff-layout,.dna-panel,.insight-workspace,.scout-workspace,.explorer-layout) * {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

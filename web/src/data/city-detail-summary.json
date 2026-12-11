@@ -1,0 +1,381 @@
+{
+  "version": "5.2.0",
+  "retrieved": "2026-10-04",
+  "bounds": [
+    112.905,
+    27.955,
+    113.11,
+    28.21
+  ],
+  "classification": {
+    "method": "Feature bbox midpoint along stationZone geographic rule",
+    "notice": "Visual study zones, not administrative district totals.",
+    "rules": {
+      "east": "lon >= 113.04",
+      "yanghu": "lon < 112.949 and 28.10 < lat < 28.15",
+      "north": "remaining lat >= 28.13",
+      "central": "remaining lat >= 28.04",
+      "south": "remaining"
+    }
+  },
+  "countsByZone": {
+    "yanghu": {
+      "counts": {
+        "water": 42,
+        "landuse": 145,
+        "building": 4364,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "heightMethods": {
+        "levels_times_3m": 629,
+        "illustrative_8m": 3722,
+        "osm_height": 13
+      },
+      "osmBuildings": 1790,
+      "overtureAdded": 2574,
+      "buildings": 4364,
+      "knownHeightCount": 13,
+      "inferredFromLevelsCount": 629,
+      "illustrativeHeightCount": 3722,
+      "heightOrLevelsRatio": 0.14711274060494958,
+      "illustrativeHeightRatio": 0.8528872593950504,
+      "total": 6076,
+      "before": {
+        "water": 42,
+        "landuse": 145,
+        "building": 1790,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "after": {
+        "water": 42,
+        "landuse": 145,
+        "building": 4364,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "beforeBuildings": 1790,
+      "newBuildings": 2574
+    },
+    "north": {
+      "counts": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 41783,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "heightMethods": {
+        "illustrative_8m": 41065,
+        "levels_times_3m": 318,
+        "osm_height": 400
+      },
+      "osmBuildings": 14078,
+      "overtureAdded": 27705,
+      "buildings": 41783,
+      "knownHeightCount": 400,
+      "inferredFromLevelsCount": 318,
+      "illustrativeHeightCount": 41065,
+      "heightOrLevelsRatio": 0.01718402220998971,
+      "illustrativeHeightRatio": 0.9828159777900103,
+      "total": 50270,
+      "before": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 14078,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "after": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 41783,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "beforeBuildings": 14078,
+      "newBuildings": 27705
+    },
+    "central": {
+      "counts": {
+        "water": 182,
+        "building": 25863,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "heightMethods": {
+        "illustrative_8m": 25838,
+        "levels_times_3m": 25
+      },
+      "osmBuildings": 1743,
+      "overtureAdded": 24120,
+      "buildings": 25863,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 25,
+      "illustrativeHeightCount": 25838,
+      "heightOrLevelsRatio": 0.0009666318679194216,
+      "illustrativeHeightRatio": 0.9990333681320805,
+      "total": 29517,
+      "before": {
+        "water": 182,
+        "building": 1743,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "after": {
+        "water": 182,
+        "building": 25863,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "beforeBuildings": 1743,
+      "newBuildings": 24120
+    },
+    "south": {
+      "counts": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 10726,
+        "landuse": 314
+      },
+      "heightMethods": {
+        "illustrative_8m": 10725,
+        "levels_times_3m": 1
+      },
+      "osmBuildings": 234,
+      "overtureAdded": 10492,
+      "buildings": 10726,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 1,
+      "illustrativeHeightCount": 10725,
+      "heightOrLevelsRatio": 9.323140033563304e-05,
+      "illustrativeHeightRatio": 0.9999067685996643,
+      "total": 11945,
+      "before": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 234,
+        "landuse": 314
+      },
+      "after": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 10726,
+        "landuse": 314
+      },
+      "beforeBuildings": 234,
+      "newBuildings": 10492
+    },
+    "east": {
+      "counts": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 27430,
+        "road": 2884,
+        "waterway": 60
+      },
+      "heightMethods": {
+        "illustrative_8m": 27415,
+        "levels_times_3m": 15
+      },
+      "osmBuildings": 1700,
+      "overtureAdded": 25730,
+      "buildings": 27430,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 15,
+      "illustrativeHeightCount": 27415,
+      "heightOrLevelsRatio": 0.0005468465184104995,
+      "illustrativeHeightRatio": 0.9994531534815895,
+      "total": 32257,
+      "before": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 1700,
+        "road": 2884,
+        "waterway": 60
+      },
+      "after": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 27430,
+        "road": 2884,
+        "waterway": 60
+      },
+      "beforeBuildings": 1700,
+      "newBuildings": 25730
+    }
+  },
+  "totals": {
+    "beforeFeatureCount": 39444,
+    "afterFeatureCount": 130065,
+    "beforeBuildingCount": 19545,
+    "buildings": 110166,
+    "osmBuildings": 19545,
+    "overtureAdded": 90621,
+    "counts": {
+      "water": 1055,
+      "green": 1780,
+      "building": 110166,
+      "landuse": 3431,
+      "waterway": 112,
+      "road": 13521
+    },
+    "heightMethods": {
+      "illustrative_8m": 108765,
+      "levels_times_3m": 988,
+      "osm_height": 413
+    },
+    "heightOrLevelsCount": 1401,
+    "illustrativeHeightCount": 108765,
+    "illustrativeHeightRatio": 0.9872828277326943,
+    "heightOrLevelsRatio": 0.012717172267305702,
+    "building": 110166,
+    "osmBuilding": 19545,
+    "addedBuilding": 90621,
+    "osmHeight": 413,
+    "levelsHeight": 988,
+    "illustrativeHeight": 108765,
+    "road": 13521,
+    "green": 1780,
+    "water": 1055
+  },
+  "sources": [
+    {
+      "name": "OpenStreetMap contributors",
+      "license": "ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "featureCount": 39444
+    },
+    {
+      "name": "East Asian buildings, through Overture Maps Foundation",
+      "dataset": "doi:10.5281/zenodo.8174931",
+      "doi": "10.5281/zenodo.8174931",
+      "url": "https://zenodo.org/records/8174931",
+      "overtureRelease": "2026-09-23.1",
+      "overtureCatalogUrl": "https://stac.overturemaps.org/2026-09-23.1/buildings/building/collection.json",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "authors": [
+        "Qian Shi",
+        "Jiajun Zhu",
+        "Zhengyu Liu",
+        "Haonan Guo",
+        "Mengxi Liu",
+        "Zihong Liu",
+        "Xiaoping Liu"
+      ],
+      "originalPublicationDate": "2023-07-22",
+      "retrieved": "2026-10-04",
+      "originalRecordDescription": "We generate a high-quality and complete vector data of buildings in East Asian regions, including China, Japan, North Korea, South Korea and Mongolia, filling the gaps in the existing public buildings data.",
+      "originalRecordLicense": {
+        "id": "cc-by-4.0"
+      },
+      "footprintMethod": "Remote sensing / machine learning building footprint extraction",
+      "limitations": [
+        "AI-derived footprints can contain omissions, false positives, merges, and positional error.",
+        "No per-building verification or measured positional accuracy is claimed.",
+        "No usable source confidence was present in the selected input records.",
+        "Publication, Overture release, and retrieval dates are not imagery acquisition dates.",
+        "The selected records have no measured height or floor count. Added 8 m heights are illustrative only."
+      ],
+      "modifications": [
+        "Selected only this DOI source from the Overture extraction.",
+        "Clipped to the existing display rectangle; removed final areas below 20 square metres.",
+        "Snapped to a six-decimal WGS84 grid using topology-preserving valid-output precision.",
+        "Preserved every previous OSM feature unchanged; rejected substantial OSM footprint overlap."
+      ],
+      "inputFeatureCount": 116180,
+      "selectedSourceCount": 97687,
+      "acceptedCount": 90621,
+      "inputSha256": "2cd331464960e74c42f07e9e0c65632d253ed63abc15a357538e447812083295",
+      "inputBytes": 70463988
+    }
+  ],
+  "heightNotice": "2.5D visual scene. OSM numeric heights and floor-derived heights keep their original methods; all added AI footprints use an explicitly illustrative 8 m height.",
+  "dataNotice": "Community OSM plus attributed remote-sensing/AI footprint data. Buildings are not field-verified. Air stations, observations, forecasts, and decision algorithms are unchanged.",
+  "deduplication": {
+    "osmPriority": true,
+    "aiOverlapThreshold": 0.2,
+    "osmOverlapThreshold": 0.5,
+    "minimumFinalAreaM2": 20.0
+  },
+  "bbox": [
+    112.905,
+    27.955,
+    113.11,
+    28.21
+  ],
+  "byZone": {
+    "yanghu": {
+      "beforeBuilding": 1790,
+      "building": 4364,
+      "addedBuilding": 2574,
+      "road": 1330,
+      "green": 188,
+      "water": 42
+    },
+    "north": {
+      "beforeBuilding": 14078,
+      "building": 41783,
+      "addedBuilding": 27705,
+      "road": 6252,
+      "green": 678,
+      "water": 88
+    },
+    "central": {
+      "beforeBuilding": 1743,
+      "building": 25863,
+      "addedBuilding": 24120,
+      "road": 2403,
+      "green": 332,
+      "water": 182
+    },
+    "south": {
+      "beforeBuilding": 234,
+      "building": 10726,
+      "addedBuilding": 10492,
+      "road": 652,
+      "green": 95,
+      "water": 141
+    },
+    "east": {
+      "beforeBuilding": 1700,
+      "building": 27430,
+      "addedBuilding": 25730,
+      "road": 2884,
+      "green": 487,
+      "water": 602
+    }
+  },
+  "source": {
+    "overtureRelease": "2026-09-23.1",
+    "studyDoi": "10.5281/zenodo.8174931",
+    "studyPublished": "2023-07-22",
+    "attribution": "East Asian buildings: Qian Shi, Jiajun Zhu, Zhengyu Liu, Haonan Guo, Mengxi Liu, Zihong Liu and Xiaoping Liu (2023), via Overture Maps Foundation",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://zenodo.org/records/8174931"
+  }
+}

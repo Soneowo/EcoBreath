@@ -1,0 +1,212 @@
+.bv-diagnostics {
+  position: fixed;
+  right: 20px;
+  bottom: 18px;
+  z-index: 85;
+  max-width: calc(100vw - 32px);
+  color: var(--bv-ink);
+  font-size: var(--bv-text-xs, 12px);
+}
+
+.bv-diagnostics-toggle {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 12px;
+  border: 1px solid #cfddc6;
+  border-radius: var(--bv-radius-control, 10px);
+  background: #f9fcf2f5;
+  box-shadow: 0 5px 20px #2847250a;
+  color: var(--bv-muted);
+  min-height: 44px;
+  margin-left: auto;
+}
+
+.bv-diagnostics-toggle small {
+  font-size: var(--bv-text-sm, 14px);
+  letter-spacing: .6px;
+  color: var(--bv-muted);
+}
+
+.bv-diagnostics-panel {
+  width: 320px;
+  max-width: 100%;
+  margin-top: 8px;
+  padding: 20px;
+  background: #fffff9f5;
+  border: 1px solid #d7e3cb;
+  border-radius: var(--bv-radius-card, 16px);
+  box-shadow: 0 15px 50px #2e4d2520;
+}
+
+.bv-diagnostics-heading>span {
+  display: block;
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: .7px;
+  color: var(--bv-muted);
+  line-height: 1.6;
+}
+
+.bv-diagnostics-heading>strong {
+  display: block;
+  margin: 8px 0 19px;
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--bv-ink);
+}
+
+.bv-diagnostics dl {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 18px 8px;
+  margin: 0;
+}
+
+.bv-diagnostics dt {
+  font-size: var(--bv-text-xs, 12px);
+  color: var(--bv-muted);
+  line-height: 1.5;
+}
+
+.bv-diagnostics dd {
+  font-size: 21px;
+  font-weight: 400;
+  margin: 5px 0 0;
+  color: var(--bv-ink);
+  line-height: 1.4;
+  letter-spacing: -.7px;
+}
+
+.bv-diagnostics dd small {
+  margin-left: 3px;
+  font-size: var(--bv-text-xs, 12px);
+  letter-spacing: 0;
+  font-weight: 400;
+  color: var(--bv-muted);
+}
+
+.bv-diagnostics-state {
+  font-size: var(--bv-text-xs, 12px) !important;
+  line-height: 1.8;
+  margin: 19px 0 16px !important;
+  color: var(--bv-muted) !important;
+  border-top: 1px solid #e0e9d6;
+  padding-top: 14px;
+}
+
+.bv-diagnostics-budget {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px 12px;
+  font-size: var(--bv-text-xs, 12px);
+  line-height: 1.6;
+  color: var(--bv-muted);
+}
+
+.bv-diagnostics-budget span {
+  display: flex;
+  justify-content: space-between;
+  gap: 9px;
+}
+
+.bv-diagnostics-budget b {
+  font-weight: 500;
+  color: var(--bv-muted);
+}
+
+.bv-diagnostics-boundary {
+  font-size: var(--bv-text-sm, 14px) !important;
+  line-height: 1.9;
+  margin: 19px 0 13px !important;
+  color: var(--bv-muted) !important;
+}
+
+.bv-diagnostics-export {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  gap: 8px;
+  border: 1px solid #d4e2c9;
+  background: var(--bv-paper);
+  color: var(--bv-muted);
+  padding: 10px;
+  border-radius: var(--bv-radius-control, 10px);
+  font-size: var(--bv-text-sm, 14px);
+  min-height: 44px;
+}
+
+.bv-diagnostics-export:disabled {
+  cursor: default;
+  opacity: .5;
+}
+
+.bv-diagnostics button:focus-visible {
+  outline: 3px solid #93b484;
+  outline-offset: 3px;
+}
+
+@media (max-width:700px) {
+  .bv-diagnostics {
+    right: 16px;
+    bottom: 96px;
+  }
+
+  .bv-diagnostics-panel {
+    width: 300px;
+    padding: 18px;
+    max-height: calc(100svh - 205px);
+    overflow: auto;
+  }
+
+  .bv-diagnostics-toggle {
+    padding: 8px 10px;
+    font-size: var(--bv-text-sm, 14px);
+    min-height: 44px;
+  }
+
+  .bv-diagnostics dd {
+    font-size: 19px;
+  }
+
+  .bv-diagnostics-toggle small {
+    font-size: var(--bv-text-sm, 14px);
+  }
+}
+
+.bv-diagnostics.inline,.bv-dialog .bv-diagnostics {
+  position: relative;
+  inset: auto;
+  z-index: auto;
+  max-width: 100%;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.bv-diagnostics.inline .bv-diagnostics-toggle,.bv-dialog .bv-diagnostics-toggle {
+  margin-left: 0;
+}
+
+.bv-diagnostics.inline .bv-diagnostics-panel,.bv-dialog .bv-diagnostics-panel {
+  width: 100%;
+  max-height: none;
+  overflow: visible;
+  box-shadow: none;
+}
+
+.bv-dialog .bv-diagnostics dl {
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 18px 8px;
+  margin: 0;
+}
+
+.bv-dialog .bv-diagnostics dt {
+  font-size: var(--bv-text-xs, 12px);
+  margin-bottom: 0;
+}
+
+.bv-dialog .bv-diagnostics dd {
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 5px 0 0;
+}

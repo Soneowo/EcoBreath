@@ -1,0 +1,27 @@
+/* Only the legacy workbench source markers share the quiet source treatment. */
+.app-shell .data-badge,
+.lab-shell .lab-source-badge,
+.lab-shell .lab-anchor-version,
+.lab-shell .lab-mini-source {
+  background: transparent;
+  color: var(--bv-muted);
+  border-color: var(--bv-line);
+  box-shadow: none;
+  letter-spacing: 0;
+}
+
+.app-shell .data-badge > span,
+.lab-shell .lab-source-badge > span {
+  display: none;
+}
+
+.app-shell .data-badge:hover,
+.lab-shell .lab-source-badge:hover {
+  color: var(--bv-ink);
+}
+
+.app-shell .data-badge:focus-visible,
+.lab-shell .lab-source-badge:focus-visible {
+  outline: 2px solid var(--bv-green);
+  outline-offset: 3px;
+}

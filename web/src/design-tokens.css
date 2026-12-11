@@ -1,0 +1,39 @@
+/* EcoBreath V5.4: shared tokens, offline system fonts, no remote font requests. */
+:root {
+  --bv-font: "EcoBreath Sans", "Segoe UI Variable Text", "Segoe UI", "PingFang SC", "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+  --bv-ink: #24352e;
+  --bv-muted: #586c61;
+  --bv-muted-on-soft: #4c6158;
+  --bv-green: #205847;
+  --bv-paper: #f5f6f2;
+  --bv-surface: #fff;
+  --bv-soft: #eaf0e8;
+  --bv-line: #dce3da;
+  --bv-focus: #205847;
+  --bv-warning: #775519;
+  --bv-warning-bg: #faf3e3;
+  --bv-danger: #9b352f;
+  --bv-text-xs: 12px;
+  --bv-text-sm: 14px;
+  --bv-text-base: 15px;
+  --bv-text-lg: 18px;
+  --bv-title-sm: 24px;
+  --bv-title: 34px;
+  --bv-display: 48px;
+  --bv-space-4: 4px;
+  --bv-space-8: 8px;
+  --bv-space-12: 12px;
+  --bv-space-16: 16px;
+  --bv-space-24: 24px;
+  --bv-space-32: 32px;
+  --bv-space-48: 48px;
+  --bv-space-64: 64px;
+  --bv-radius-control: 10px;
+  --bv-radius-card: 16px;
+  --bv-radius-panel: 24px;
+  --bv-shadow: 0 8px 32px #24383212;
+  --bv-motion-fast: 150ms;
+  --bv-motion-panel: 240ms;
+  font-family: var(--bv-font);
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,1073 @@
+{
+  "source": "OpenStreetMap place anchors",
+  "stations": [
+    {
+      "id": "S07",
+      "name": "五一滨江片区",
+      "lat": 28.1986407,
+      "lon": 112.9639139,
+      "zone": "north",
+      "areaLabel": "五一商圈西侧 · 湘江中路周边",
+      "source": {
+        "osm": "node/13992527081",
+        "name": "湘江中路",
+        "coordinate_kind": "node"
+      }
+    },
+    {
+      "id": "S08",
+      "name": "坡子街片区",
+      "lat": 28.1886772,
+      "lon": 112.965451,
+      "zone": "north",
+      "areaLabel": "坡子街街道周边",
+      "source": {
+        "osm": "node/5839885525",
+        "name": "坡子街街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S09",
+      "name": "天心阁片区",
+      "lat": 28.1883325,
+      "lon": 112.9763119,
+      "zone": "north",
+      "areaLabel": "天心公园周边",
+      "source": {
+        "osm": "relation/17922539",
+        "name": "天心公园",
+        "coordinate_kind": "feature_bbox_center"
+      }
+    },
+    {
+      "id": "S10",
+      "name": "城南路片区",
+      "lat": 28.1844272,
+      "lon": 112.9753371,
+      "zone": "north",
+      "areaLabel": "城南路街道周边",
+      "source": {
+        "osm": "node/5839885658",
+        "name": "城南路街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S11",
+      "name": "裕南街片区",
+      "lat": 28.1670593,
+      "lon": 112.9645156,
+      "zone": "north",
+      "areaLabel": "裕南街街道周边",
+      "source": {
+        "osm": "node/8528946257",
+        "name": "裕南街街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S12",
+      "name": "金盆岭片区",
+      "lat": 28.1657729,
+      "lon": 112.9777335,
+      "zone": "north",
+      "areaLabel": "金盆岭街道周边",
+      "source": {
+        "osm": "node/8528946256",
+        "name": "金盆岭街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S13",
+      "name": "赤岭路片区",
+      "lat": 28.1490492,
+      "lon": 112.9666614,
+      "zone": "north",
+      "areaLabel": "赤岭路街道周边",
+      "source": {
+        "osm": "node/8528946258",
+        "name": "赤岭路街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S14",
+      "name": "南郊公园片区",
+      "lat": 28.1443878,
+      "lon": 112.9598107,
+      "zone": "north",
+      "areaLabel": "南郊公园周边",
+      "source": {
+        "osm": "way/546822136",
+        "name": "南郊公园",
+        "coordinate_kind": "feature_bbox_center"
+      }
+    },
+    {
+      "id": "S15",
+      "name": "新开铺片区",
+      "lat": 28.1346693,
+      "lon": 112.9644298,
+      "zone": "central",
+      "areaLabel": "新开铺街道周边",
+      "source": {
+        "osm": "node/8528946260",
+        "name": "新开铺街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S16",
+      "name": "文源片区",
+      "lat": 28.1390591,
+      "lon": 112.9870032,
+      "zone": "central",
+      "areaLabel": "文源街道周边",
+      "source": {
+        "osm": "node/8528946259",
+        "name": "文源街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S17",
+      "name": "青园片区",
+      "lat": 28.1224069,
+      "lon": 112.9832267,
+      "zone": "central",
+      "areaLabel": "青园街道周边",
+      "source": {
+        "osm": "node/8528946287",
+        "name": "青园街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S18",
+      "name": "湘府文化片区",
+      "lat": 28.1136208,
+      "lon": 112.9775673,
+      "zone": "central",
+      "areaLabel": "湘府文化公园周边",
+      "source": {
+        "osm": "way/492303636",
+        "name": "湘府文化公园",
+        "coordinate_kind": "feature_bbox_center"
+      }
+    },
+    {
+      "id": "S19",
+      "name": "桂花坪片区",
+      "lat": 28.1059371,
+      "lon": 112.9750549,
+      "zone": "central",
+      "areaLabel": "桂花坪街道周边",
+      "source": {
+        "osm": "node/5839698822",
+        "name": "桂花坪街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S20",
+      "name": "黑石铺片区",
+      "lat": 28.1024209,
+      "lon": 112.9604816,
+      "zone": "central",
+      "areaLabel": "黑石铺街道周边",
+      "source": {
+        "osm": "node/8528946288",
+        "name": "黑石铺街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S21",
+      "name": "大托铺片区",
+      "lat": 28.0591696,
+      "lon": 112.9485347,
+      "zone": "central",
+      "areaLabel": "大托铺街道周边",
+      "source": {
+        "osm": "node/5839667708",
+        "name": "大托铺街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S22",
+      "name": "先锋片区",
+      "lat": 28.067935,
+      "lon": 112.9959418,
+      "zone": "central",
+      "areaLabel": "先锋街道周边",
+      "source": {
+        "osm": "node/8528946290",
+        "name": "先锋街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S23",
+      "name": "年轮广场片区",
+      "lat": 28.0716209,
+      "lon": 113.0043705,
+      "zone": "central",
+      "areaLabel": "年轮广场周边",
+      "source": {
+        "osm": "way/195555979",
+        "name": "年轮广场",
+        "coordinate_kind": "feature_bbox_center"
+      }
+    },
+    {
+      "id": "S24",
+      "name": "芙蓉南片区",
+      "lat": 28.0368827,
+      "lon": 112.9905859,
+      "zone": "south",
+      "areaLabel": "芙蓉南城际站周边",
+      "source": {
+        "osm": "node/3410043448",
+        "name": "芙蓉南",
+        "coordinate_kind": "node"
+      }
+    },
+    {
+      "id": "S25",
+      "name": "暮云东部片区",
+      "lat": 28.0127225,
+      "lon": 113.0163003,
+      "zone": "south",
+      "areaLabel": "团山子周边",
+      "source": {
+        "osm": "node/6144905734",
+        "name": "团山子",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S26",
+      "name": "南托片区",
+      "lat": 28.0247304,
+      "lon": 112.9760672,
+      "zone": "south",
+      "areaLabel": "南托街道周边",
+      "source": {
+        "osm": "node/8528946255",
+        "name": "南托街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S27",
+      "name": "暮云片区",
+      "lat": 28.0167357,
+      "lon": 112.9972043,
+      "zone": "south",
+      "areaLabel": "暮云街道周边",
+      "source": {
+        "osm": "node/5832597312",
+        "name": "暮云街道",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S28",
+      "name": "暮云南部片区",
+      "lat": 27.9935097,
+      "lon": 113.0006141,
+      "zone": "south",
+      "areaLabel": "暮云城际站周边",
+      "source": {
+        "osm": "node/3410043449",
+        "name": "暮云",
+        "coordinate_kind": "node"
+      }
+    },
+    {
+      "id": "S29",
+      "name": "兴马洲片区",
+      "lat": 27.9945493,
+      "lon": 112.973835,
+      "zone": "south",
+      "areaLabel": "兴马洲周边",
+      "source": {
+        "osm": "way/448005722",
+        "name": "兴马洲",
+        "coordinate_kind": "feature_bbox_center"
+      }
+    },
+    {
+      "id": "S30",
+      "name": "南部融城片区",
+      "lat": 27.981252,
+      "lon": 113.009154,
+      "zone": "south",
+      "areaLabel": "罗家坝子周边",
+      "source": {
+        "osm": "node/4780843569",
+        "name": "罗家坝子",
+        "coordinate_kind": "locality_node"
+      }
+    },
+    {
+      "id": "S31",
+      "name": "湘江风光带片区",
+      "lat": 28.184359,
+      "lon": 112.962747,
+      "zone": "north",
+      "areaLabel": "天心区 · 湘江风光带附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/547357069",
+        "url": "https://www.openstreetmap.org/way/547357069",
+        "name": "湘江风光带",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.184359,
+        "anchor_lon": 112.962747,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-4a.osm",
+          "tmp/tianxin-map-assets/map-5a.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S32",
+      "name": "贺龙体育馆片区",
+      "lat": 28.1782792,
+      "lon": 112.9767853,
+      "zone": "north",
+      "areaLabel": "天心区 · 贺龙体育馆附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/1304583732",
+        "url": "https://www.openstreetmap.org/way/1304583732",
+        "name": "贺龙体育馆",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1782792,
+        "anchor_lon": 112.9767853,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-5b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "stadium"
+        }
+      }
+    },
+    {
+      "id": "S33",
+      "name": "火车头公园片区",
+      "lat": 28.1507571,
+      "lon": 112.9563774,
+      "zone": "north",
+      "areaLabel": "天心区 · 长沙火车头公园附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/547357061",
+        "url": "https://www.openstreetmap.org/way/547357061",
+        "name": "长沙火车头公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1507571,
+        "anchor_lon": 112.9563774,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-4a.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S34",
+      "name": "天鸿社区片区",
+      "lat": 28.1476911,
+      "lon": 112.9846672,
+      "zone": "north",
+      "areaLabel": "天心区 · 天鸿社区附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/13855981076",
+        "url": "https://www.openstreetmap.org/node/13855981076",
+        "name": "天鸿社区",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.1476911,
+        "anchor_lon": 112.9846672,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-4b.osm"
+        ],
+        "anchor_tags": {
+          "place": "quarter"
+        }
+      }
+    },
+    {
+      "id": "S35",
+      "name": "湘园文化片区",
+      "lat": 28.12044,
+      "lon": 112.9675486,
+      "zone": "central",
+      "areaLabel": "天心区 · 湘园文化创意公园附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/4652921445",
+        "url": "https://www.openstreetmap.org/node/4652921445",
+        "name": "湘园文化创意公园",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.12044,
+        "anchor_lon": 112.9675486,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-3a.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S36",
+      "name": "状元坡社区片区",
+      "lat": 28.1343876,
+      "lon": 112.9951648,
+      "zone": "central",
+      "areaLabel": "天心区 · 状元坡社区附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/13855981075",
+        "url": "https://www.openstreetmap.org/node/13855981075",
+        "name": "状元坡社区",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.1343876,
+        "anchor_lon": 112.9951648,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-3b.osm"
+        ],
+        "anchor_tags": {
+          "place": "quarter"
+        }
+      }
+    },
+    {
+      "id": "S37",
+      "name": "黑黎社区公园片区",
+      "lat": 28.0930732,
+      "lon": 112.9841511,
+      "zone": "central",
+      "areaLabel": "天心区 · 黑黎社区公园附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/650382368",
+        "url": "https://www.openstreetmap.org/way/650382368",
+        "name": "黑黎社区公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.0930732,
+        "anchor_lon": 112.9841511,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-2.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S38",
+      "name": "大托交通片区",
+      "lat": 28.0857724,
+      "lon": 112.9835626,
+      "zone": "central",
+      "areaLabel": "天心区 · 大托附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/11091430978",
+        "url": "https://www.openstreetmap.org/node/11091430978",
+        "name": "大托",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0857724,
+        "anchor_lon": 112.9835626,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-2.osm"
+        ],
+        "anchor_tags": {
+          "railway": "station"
+        }
+      }
+    },
+    {
+      "id": "S39",
+      "name": "怡海星城片区",
+      "lat": 28.0505388,
+      "lon": 113.0040282,
+      "zone": "central",
+      "areaLabel": "天心区 · 怡海星城附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/656532380",
+        "url": "https://www.openstreetmap.org/way/656532380",
+        "name": "怡海星城",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.0505388,
+        "anchor_lon": 113.0040282,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-1.osm",
+          "tmp/tianxin-map-assets/map-2.osm"
+        ],
+        "anchor_tags": {
+          "landuse": "residential"
+        }
+      }
+    },
+    {
+      "id": "S40",
+      "name": "比华利山片区",
+      "lat": 28.052451,
+      "lon": 112.9703222,
+      "zone": "central",
+      "areaLabel": "天心区 · 比华利山附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/655920445",
+        "url": "https://www.openstreetmap.org/way/655920445",
+        "name": "比华利山",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.052451,
+        "anchor_lon": 112.9703222,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-2.osm"
+        ],
+        "anchor_tags": {
+          "landuse": "residential"
+        }
+      }
+    },
+    {
+      "id": "S41",
+      "name": "生态动物园片区",
+      "lat": 28.0357858,
+      "lon": 112.9992396,
+      "zone": "south",
+      "areaLabel": "天心区 · 长沙生态动物园附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/568516861",
+        "url": "https://www.openstreetmap.org/way/568516861",
+        "name": "长沙生态动物园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.0357858,
+        "anchor_lon": 112.9992396,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-1.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park",
+          "tourism": "zoo"
+        }
+      }
+    },
+    {
+      "id": "S42",
+      "name": "老屋湾片区",
+      "lat": 27.986723,
+      "lon": 112.978476,
+      "zone": "south",
+      "areaLabel": "天心区 · 老屋湾附近",
+      "insideTianxin": true,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/4780843578",
+        "url": "https://www.openstreetmap.org/node/4780843578",
+        "name": "老屋湾",
+        "coordinate_kind": "node",
+        "anchor_lat": 27.986723,
+        "anchor_lon": 112.978476,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-0.osm"
+        ],
+        "anchor_tags": {
+          "place": "village"
+        }
+      }
+    },
+    {
+      "id": "S43",
+      "name": "晓园公园片区",
+      "lat": 28.1986408,
+      "lon": 113.0024831,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 晓园公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/271093405",
+        "url": "https://www.openstreetmap.org/way/271093405",
+        "name": "晓园公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1986408,
+        "anchor_lon": 113.0024831,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-5b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S44",
+      "name": "万家丽广场片区",
+      "lat": 28.1947975,
+      "lon": 113.0248642,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 万家丽广场附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/7663798941",
+        "url": "https://www.openstreetmap.org/node/7663798941",
+        "name": "万家丽广场",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.1947975,
+        "anchor_lon": 113.0248642,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-5b.osm"
+        ],
+        "anchor_tags": {
+          "railway": "station"
+        }
+      }
+    },
+    {
+      "id": "S45",
+      "name": "隆平中央公园片区",
+      "lat": 28.1920906,
+      "lon": 113.0525356,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 隆平中央公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/643106023",
+        "url": "https://www.openstreetmap.org/way/643106023",
+        "name": "隆平中央公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1920906,
+        "anchor_lon": 113.0525356,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-5.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S46",
+      "name": "东湖公园片区",
+      "lat": 28.1884753,
+      "lon": 113.0840519,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 东湖公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/1385786706",
+        "url": "https://www.openstreetmap.org/way/1385786706",
+        "name": "东湖公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1884753,
+        "anchor_lon": 113.0840519,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-5.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S47",
+      "name": "桂花公园片区",
+      "lat": 28.1742705,
+      "lon": 112.9981502,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 桂花公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/566739724",
+        "url": "https://www.openstreetmap.org/way/566739724",
+        "name": "桂花公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1742705,
+        "anchor_lon": 112.9981502,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-4b.osm",
+          "tmp/tianxin-map-assets/map-5b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S48",
+      "name": "黎托片区",
+      "lat": 28.171232,
+      "lon": 113.0536547,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 黎托街道附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/8529292408",
+        "url": "https://www.openstreetmap.org/node/8529292408",
+        "name": "黎托街道",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.171232,
+        "anchor_lon": 113.0536547,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-4.osm"
+        ],
+        "anchor_tags": {
+          "place": "suburb"
+        }
+      }
+    },
+    {
+      "id": "S49",
+      "name": "沙湾公园片区",
+      "lat": 28.1566767,
+      "lon": 113.0312641,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 沙湾公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/492244390",
+        "url": "https://www.openstreetmap.org/way/492244390",
+        "name": "沙湾公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1566767,
+        "anchor_lon": 113.0312641,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-4b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S50",
+      "name": "黎托生态公园片区",
+      "lat": 28.1501937,
+      "lon": 113.0652677,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 黎托生态公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/1288123167",
+        "url": "https://www.openstreetmap.org/way/1288123167",
+        "name": "黎托生态公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1501937,
+        "anchor_lon": 113.0652677,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-4.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S51",
+      "name": "国展体育公园片区",
+      "lat": 28.1472778,
+      "lon": 113.0803829,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 长沙国展中心体育公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/1173738504",
+        "url": "https://www.openstreetmap.org/way/1173738504",
+        "name": "长沙国展中心体育公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1472778,
+        "anchor_lon": 113.0803829,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-4.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S52",
+      "name": "圭塘河生态片区",
+      "lat": 28.1380076,
+      "lon": 113.027552,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 圭塘河生态公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/546822138",
+        "url": "https://www.openstreetmap.org/way/546822138",
+        "name": "圭塘河生态公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1380076,
+        "anchor_lon": 113.027552,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-3b.osm",
+          "tmp/tianxin-map-assets/map-4b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S53",
+      "name": "红星公园片区",
+      "lat": 28.1252243,
+      "lon": 112.9986051,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 红星公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/529540623",
+        "url": "https://www.openstreetmap.org/way/529540623",
+        "name": "红星公园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1252243,
+        "anchor_lon": 112.9986051,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-3b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S54",
+      "name": "湖南省植物园片区",
+      "lat": 28.106959,
+      "lon": 113.0267063,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 湖南省植物园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/1076849410",
+        "url": "https://www.openstreetmap.org/way/1076849410",
+        "name": "湖南省植物园",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.106959,
+        "anchor_lon": 113.0267063,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-3b.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "garden"
+        }
+      }
+    },
+    {
+      "id": "S55",
+      "name": "中航城山水片区",
+      "lat": 28.1025148,
+      "lon": 113.0440028,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 中航城山水间附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "way/866126211",
+        "url": "https://www.openstreetmap.org/way/866126211",
+        "name": "中航城山水间",
+        "coordinate_kind": "polygon_representative_point",
+        "anchor_lat": 28.1025148,
+        "anchor_lon": 113.0440028,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-3.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    },
+    {
+      "id": "S56",
+      "name": "同升片区",
+      "lat": 28.0717187,
+      "lon": 113.0284402,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 同升街道附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/8529292413",
+        "url": "https://www.openstreetmap.org/node/8529292413",
+        "name": "同升街道",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0717187,
+        "anchor_lon": 113.0284402,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-2.osm"
+        ],
+        "anchor_tags": {
+          "place": "suburb"
+        }
+      }
+    },
+    {
+      "id": "S57",
+      "name": "坝上片区",
+      "lat": 28.0731787,
+      "lon": 113.0457384,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 坝上附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/6144972103",
+        "url": "https://www.openstreetmap.org/node/6144972103",
+        "name": "坝上",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0731787,
+        "anchor_lon": 113.0457384,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-2.osm"
+        ],
+        "anchor_tags": {
+          "place": "hamlet"
+        }
+      }
+    },
+    {
+      "id": "S58",
+      "name": "跳马片区",
+      "lat": 28.0551442,
+      "lon": 113.0689363,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 跳马镇附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/5832630182",
+        "url": "https://www.openstreetmap.org/node/5832630182",
+        "name": "跳马镇",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0551442,
+        "anchor_lon": 113.0689363,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-2.osm"
+        ],
+        "anchor_tags": {
+          "place": "town"
+        }
+      }
+    },
+    {
+      "id": "S59",
+      "name": "田心桥村片区",
+      "lat": 28.0197771,
+      "lon": 113.0254652,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 田心桥村附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/6144905730",
+        "url": "https://www.openstreetmap.org/node/6144905730",
+        "name": "田心桥村",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0197771,
+        "anchor_lon": 113.0254652,
+        "local_sources": [
+          "tmp/tianxin-map-assets/map-1.osm"
+        ],
+        "anchor_tags": {
+          "place": "village"
+        }
+      }
+    },
+    {
+      "id": "S60",
+      "name": "石燕湖生态片区",
+      "lat": 28.0104911,
+      "lon": 113.080874,
+      "zone": "east",
+      "areaLabel": "东侧周边 · 石燕湖生态公园附近",
+      "insideTianxin": false,
+      "deployment": "hypothetical_demo",
+      "source": {
+        "provider": "OpenStreetMap",
+        "osm": "node/6149140328",
+        "url": "https://www.openstreetmap.org/node/6149140328",
+        "name": "石燕湖生态公园",
+        "coordinate_kind": "node",
+        "anchor_lat": 28.0104911,
+        "anchor_lon": 113.080874,
+        "local_sources": [
+          "tmp/east-map-assets/map-east-1.osm"
+        ],
+        "anchor_tags": {
+          "leisure": "park"
+        }
+      }
+    }
+  ],
+  "notice": "真实地名锚点仅作为假设空气站布设依据；不是官方空气监测站名录。新增东侧点位属于周边对照范围。"
+}

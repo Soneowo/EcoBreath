@@ -1,0 +1,178 @@
+/* Model-connected workspace: the existing paper and forest-green identity. */
+.bv-shell {
+  --bv-context-height: 64px;
+  --bv-ease-settle: cubic-bezier(.16, 1, .3, 1);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+.mp-linked-time { margin: 16px 0 4px; }
+.mp-linked-time .bv-global-time { border-radius: 10px; padding: 10px 16px; }
+.mp-linked-time .bv-time-readout strong { font-size: 24px; }
+.mp-plot circle[role=button] { cursor: pointer; }
+.mp-plot circle[role=button]:focus-visible { outline: 2px solid var(--bv-focus); outline-offset: 4px; }
+
+.bv-header { gap: 20px; }
+.bv-brand strong { letter-spacing: -.025em; }
+.bv-header nav { border-radius: 12px; }
+.bv-header nav button { border-radius: 9px; }
+.bv-header nav button.active { font-weight: 600; }
+.bv-source { border-radius: 10px; }
+.bv-shell :is(.bv-button, .bv-icon-button, .bv-map-service, .bv-context-chip) {
+  transition: background-color 160ms ease-out, color 160ms ease-out, border-color 160ms ease-out;
+}
+.bv-shell :is(input, select) { caret-color: var(--bv-green); }
+.bv-shell :is(input, select)::placeholder { color: var(--bv-muted); opacity: 1; }
+.bv-shell :is(button, a, select, input, summary):focus-visible {
+  outline: 2px solid var(--bv-focus);
+  outline-offset: 4px;
+}
+.bv-shell :is(.bv-world-detail, .bv-world-drawer, .pr-analysis-table-scroll) {
+  scrollbar-color: #b1c0b3 var(--bv-paper);
+  scrollbar-width: thin;
+}
+
+/* This is a shared source ledger, not another dashboard card. */
+.bv-model-context {
+  min-height: var(--bv-context-height);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px 28px;
+  background: var(--bv-soft);
+  border-bottom: 1px solid var(--bv-line);
+  color: var(--bv-ink);
+  position: relative;
+  z-index: 30;
+}
+.bv-model-context-main { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.bv-model-context-main > svg { flex: none; color: var(--bv-green); width: 18px; height: 18px; }
+.bv-model-context-main > div { min-width: 0; }
+.bv-model-context-main strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.5; }
+.bv-model-context-main small { display: block; margin-top: 1px; font-size: 12px; line-height: 1.5; color: var(--bv-muted-on-soft); overflow-wrap: anywhere; }
+.bv-model-context-facts { display: flex; gap: 8px 18px; align-items: center; flex: 1; min-width: 0; flex-wrap: wrap; color: var(--bv-muted-on-soft); font-size: 12px; line-height: 1.5; }
+.bv-model-context-facts > span { white-space: nowrap; }
+.bv-model-context-facts strong { color: var(--bv-ink); font-weight: 600; }
+.bv-model-context-action { display: flex; align-items: center; gap: 8px; margin-left: auto; flex-shrink: 0; }
+.bv-context-chip { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; padding: 6px 10px; border: 1px solid #b1c5b9; border-radius: 9px; color: var(--bv-green); background: transparent; font: 500 12px/1.5 var(--bv-font); white-space: nowrap; }
+button.bv-context-chip:hover { background: var(--bv-surface); border-color: var(--bv-green); }
+.bv-context-chip[data-active=true] { color: var(--bv-green); background: var(--bv-surface); }
+.bv-model-context-action > .bv-button { min-height: 36px; padding: 6px 12px; font-size: 12px; }
+.bv-shell:has(.bv-model-context) .bv-world { height: calc(100svh - var(--bv-header-height) - var(--bv-context-height)); min-height: 640px; }
+
+.bv-world { column-gap: 20px; }
+.bv-world-caption h1 { font-size: 28px; line-height: 1.4; letter-spacing: -.025em; margin-bottom: 6px; }
+.bv-world-caption p { max-width: 76ch; line-height: 1.65; }
+.bv-world-status { padding-left: 20px; }
+.bv-mode-strip { border-radius: 16px; }
+.bv-mode-strip button { border-radius: 10px; }
+.bv-mode-strip button small { font-weight: 500; }
+.bv-mode-strip button span { letter-spacing: .02em; }
+.bv-world-detail, .bv-world-drawer { border-radius: 16px; }
+.bv-dialog { border-radius: 16px; }
+.bv-global-time { border-radius: 16px; }
+.bv-node-heading { font-size: 18px; line-height: 1.45; }
+.bv-world-detail label { font-size: 13px; }
+.bv-world-detail select { font-size: 14px; }
+.bv-peak { margin-top: 20px; padding-top: 20px; }
+.bv-peak strong { font-size: 30px; letter-spacing: -.025em; }
+.bv-basemap-note { margin-top: 20px; padding-top: 16px; }
+.bv-world-note { padding-left: 0; padding-right: 0; }
+
+.bv-world-pollutants { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; padding: 4px; margin: 16px 0 0; background: var(--bv-paper); border-radius: 10px; }
+.bv-world-pollutants button { min-width: 0; min-height: 36px; padding: 6px 4px; border: 0; border-radius: 7px; background: transparent; color: var(--bv-muted); font-size: 12px; line-height: 1.5; font-weight: 500; white-space: nowrap; }
+.bv-world-pollutants button:hover:not(:disabled):not([aria-pressed=true]) { color: var(--bv-green); background: var(--bv-soft); }
+.bv-world-pollutants button[aria-pressed=true] { background: var(--bv-green); color: var(--bv-surface); }
+.bv-world-pollutants button[aria-pressed=true]:hover { background: var(--bv-green); color: var(--bv-surface); }
+.bv-world-pollutants button:disabled { opacity: .45; cursor: not-allowed; }
+.bv-page-source { display: flex; align-items: center; gap: 10px 16px; flex-wrap: wrap; padding: 12px 0 16px; margin: -4px 0 24px; border-bottom: 1px solid var(--bv-line); font-size: 13px; line-height: 1.65; color: var(--bv-muted); }
+.bv-page-source strong { color: var(--bv-green); font-weight: 600; }
+.bv-page-source p { margin: 0; font-size: 13px; }
+.bv-page-source > button { margin-left: auto; }
+
+/* Consistent reading rhythm in the practical views. */
+.bv-shell:has(.bv-model-context[data-model-linked=true]) .pr-analysis-source { display: none; }
+.bv-space-heading h1 { letter-spacing: -.025em; }
+.bv-space-heading p { max-width: 75ch; line-height: 1.7; }
+.pr-page-tabs { gap: 8px; }
+.pr-page-tabs > button { border-radius: 10px; }
+.bv-shell :is(.pr-analysis-chart, .pr-analysis-directory, .pp-controls, .pp-results, .practical-sensing-plan) { border-radius: 16px; }
+.bv-shell :is(.pr-analysis-table-scroll, .mp-table-scroll) tbody tr { transition: background-color 140ms ease-out; }
+.bv-shell :is(.pr-analysis-table-scroll, .mp-table-scroll) tbody tr:hover { background: var(--bv-soft); }
+.bv-shell :is(.pr-analysis-chart, .pr-analysis-directory) h2 { letter-spacing: -.015em; }
+.bv-shell :is(.pr-analysis-controls, .pp-controls) label { line-height: 1.6; }
+.bv-shell :is(.pr-analysis-table-scroll, .mp-table-scroll) th { text-align: left; }
+
+@media (max-width: 1250px) and (min-width: 901px) {
+  .bv-header { padding: 0 20px; gap: 12px; }
+  .bv-header nav button { padding: 8px 10px; gap: 6px; }
+  .bv-header nav button svg { width: 16px; height: 16px; }
+  .bv-model-context { padding-inline: 20px; gap: 16px; }
+  .bv-model-context-facts { gap: 4px 12px; }
+  .bv-world { grid-template-columns: 132px minmax(0, 1fr) 264px; gap: 16px; }
+  .bv-world[data-details-collapsed=true] { grid-template-columns: 132px minmax(0, 1fr); }
+  .bv-world-detail, .bv-world-drawer { padding: 16px; }
+}
+@media (max-width: 1100px) and (min-width: 901px) {
+  .bv-brand strong { font-size: 20px; }
+  .bv-header nav button { padding-inline: 8px; }
+  .bv-header nav button svg { display: none; }
+  .bv-header-actions { gap: 6px; }
+  .bv-source { padding-inline: 8px; }
+  .bv-model-context-facts { max-width: 280px; }
+  .bv-world { grid-template-columns: 120px minmax(0, 1fr) 250px; }
+  .bv-world[data-details-collapsed=true] { grid-template-columns: 120px minmax(0, 1fr); }
+  .bv-world-top { gap: 16px; }
+  .bv-world-caption h1 { font-size: 25px; }
+  .bv-world-status { min-width: 170px; gap: 8px; padding-left: 16px; }
+}
+@media (min-width: 901px) and (max-height: 820px) {
+  .bv-shell:has(.bv-model-context) .bv-world { min-height: 576px; grid-template-rows: auto minmax(280px, 1fr) auto; row-gap: 12px; padding-block: 16px 12px; }
+  .bv-world-stage { min-height: 280px; }
+  .bv-world-top { gap: 16px; }
+  .bv-world-caption h1 { font-size: 25px; }
+  .bv-world-caption p { font-size: 12px; }
+  .bv-world-detail { max-height: 100%; }
+  .bv-mode-strip { gap: 3px; }
+  .bv-mode-strip button { min-height: 41px; padding: 4px 9px; }
+  .bv-mode-strip button span { font-size: 12px; }
+  .bv-mode-strip button small { font-size: 13px; }
+  .bv-world-pollutants { margin-top: 12px; }
+}
+.bv-world[data-stage-focus=true] { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 900px) {
+  .bv-header { gap: 8px; }
+  .bv-header nav { overflow-x: auto; scrollbar-width: none; }
+  .bv-header nav::-webkit-scrollbar { display: none; }
+  .bv-header nav button { font-size: 12px; padding-inline: 4px; }
+  .bv-model-context { min-height: 0; flex-wrap: wrap; padding: 14px 16px; gap: 10px 16px; }
+  .bv-model-context-main { flex: 1 1 220px; }
+  .bv-model-context-facts { flex-basis: 100%; order: 3; gap: 6px 16px; }
+  .bv-model-context-action { flex-shrink: 0; }
+  .bv-shell:has(.bv-model-context) .bv-world { height: auto; min-height: 0; }
+  .bv-world { gap: 16px; }
+  .bv-world-caption h1 { font-size: 28px; }
+  .bv-world-pollutants { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .bv-world-pollutants button { min-height: 44px; font-size: 13px; }
+  .bv-page-source > button { margin-left: 0; }
+}
+@media (max-width: 500px) {
+  .bv-header { padding: 12px; }
+  .bv-brand strong { font-size: 18px; }
+  .bv-header nav { gap: 2px; padding: 4px 2px; }
+  .bv-header nav button { font-size: 12px; padding: 8px 3px; }
+  .bv-header nav button svg { width: 16px; height: 16px; }
+  .bv-model-context { padding: 12px; gap: 10px; }
+  .bv-model-context-main { flex-basis: 100%; }
+  .bv-model-context-facts { gap: 6px 12px; }
+  .bv-model-context-action { margin-left: 0; flex-wrap: wrap; }
+  .bv-context-chip, .bv-model-context-action > .bv-button { min-height: 44px; }
+  .bv-world-caption h1 { font-size: 25px; }
+  .bv-world-caption p { font-size: 13px; }
+  .bv-world-status { padding-left: 0; }
+  .bv-world-note { font-size: 12px; }
+  .bv-page-source { font-size: 13px; margin-bottom: 20px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bv-shell *, .bv-shell *::before, .bv-shell *::after { transition-duration: 0s !important; scroll-behavior: auto !important; }
+  .bv-space { animation: none; }
+}

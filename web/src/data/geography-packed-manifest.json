@@ -1,0 +1,22 @@
+{
+  "schema": "ecobreath-geography-packed-1.0",
+  "encoding": "gzip/base64",
+  "generatedFrom": "tianxin-geography.json",
+  "sourceBytes": 65744933,
+  "compressedBytes": 7974768,
+  "base64Bytes": 10633024,
+  "features": 130065,
+  "counts": {
+    "water": 1055,
+    "green": 1780,
+    "building": 110166,
+    "landuse": 3431,
+    "waterway": 112,
+    "road": 13521
+  },
+  "sourceSha256": "dca356e66b6d2de630c74aeca0d6876d76f71106115b95a663c248c9d6352bf5",
+  "compressedSha256": "78481f5dea7cb147b9d1838968d8d45693e06cba2dee86021eba96d5e9455071",
+  "roundtripSha256": "dca356e66b6d2de630c74aeca0d6876d76f71106115b95a663c248c9d6352bf5",
+  "byteExact": true,
+  "notice": "Lossless packaging only. No feature, coordinate, property, order, height metadata or attribution is removed or changed. Original JSON and provenance remain authoritative."
+}

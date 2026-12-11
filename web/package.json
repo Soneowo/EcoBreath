@@ -1,0 +1,31 @@
+{
+  "name": "ecobreath",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/check-assets.mjs && tsc --noEmit && vite build",
+    "build:offline": "npm run build && node scripts/build-model-offline.mjs",
+    "test": "node scripts/check-assets.mjs && node verify-model-integration.mjs && node verify-model-linkage.mjs && node src/visual-engine/practical/verify-planner.mjs && node --test ../desktop/test-prediction-process.cjs ../desktop/test-latest-result.cjs",
+    "map:unpack": "node scripts/check-assets.mjs --unpack",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "maplibre-gl": "5.21.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "esbuild": "0.25.12"
+  },
+  "license": "MIT"
+}

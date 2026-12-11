@@ -1,0 +1,644 @@
+{
+  "name": "Tianxin District, Yanghu and eastern Changsha: OSM with attributed East Asian AI building footprints",
+  "retrieved": "2026-10-03",
+  "sources": [
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/3202707/full",
+      "purpose": "Tianxin administrative boundary, relation 3202707"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,27.96,113.04,28.005",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.005,113.04,28.05",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.05,113.04,28.095",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.095,112.975,28.14",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.975,28.095,113.04,28.14",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.14,112.975,28.175",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.975,28.14,113.04,28.175",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.175,112.975,28.205",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.975,28.175,113.04,28.205",
+      "purpose": "OSM nodes, ways and relations"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.916,28.111,112.954,28.145",
+      "purpose": "Existing Yanghu high detail geography"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/14964262/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/16731304/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/16734078/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/16735978/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/21088717/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/21088718/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/21156029/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/5940862/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/8727387/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/9090682/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/9600800/full",
+      "purpose": "Complete multipolygon members crossing source bounds"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,27.955,113.11,28.005",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        27.955,
+        113.11,
+        28.005
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,28.005,113.11,28.05",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        28.005,
+        113.11,
+        28.05
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,28.05,113.11,28.095",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        28.05,
+        113.11,
+        28.095
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,28.095,113.11,28.14",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        28.095,
+        113.11,
+        28.14
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,28.14,113.11,28.175",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        28.14,
+        113.11,
+        28.175
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=113.04,28.175,113.11,28.21",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        113.04,
+        28.175,
+        113.11,
+        28.21
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.905,27.955,112.91,28.21",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        112.905,
+        27.955,
+        112.91,
+        28.21
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,27.955,113.04,27.96",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        112.91,
+        27.955,
+        113.04,
+        27.96
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/map?bbox=112.91,28.205,113.04,28.21",
+      "purpose": "Additional rectangular context eastward and at outer margins",
+      "bbox": [
+        112.91,
+        28.205,
+        113.04,
+        28.21
+      ]
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/6056336/full",
+      "purpose": "Complete newly encountered water multipolygons"
+    },
+    {
+      "url": "https://api.openstreetmap.org/api/0.6/relation/8896394/full",
+      "purpose": "Complete newly encountered water multipolygons"
+    }
+  ],
+  "source_url": "https://www.openstreetmap.org/relation/3202707",
+  "license": "Open Database License (ODbL) 1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors; East Asian buildings © Shi, Zhu, Liu, Guo, Liu, Liu and Liu (2023), CC BY 4.0, via Overture Maps Foundation",
+  "attribution_url": "https://www.openstreetmap.org/copyright",
+  "crs": "WGS84 / EPSG:4326",
+  "display_bbox": [
+    112.905,
+    27.955,
+    113.11,
+    28.21
+  ],
+  "source_query_bbox": [
+    112.905,
+    27.955,
+    113.11,
+    28.21
+  ],
+  "district_bbox": [
+    112.923474,
+    27.969036,
+    113.032775,
+    28.199123
+  ],
+  "boundary_relation": "3202707",
+  "boundary_unchanged": true,
+  "features": {
+    "water": 1055,
+    "green": 1780,
+    "building": 110166,
+    "landuse": 3431,
+    "waterway": 112,
+    "road": 13521
+  },
+  "feature_total": 130065,
+  "building_height_methods": {
+    "illustrative_8m": 108765,
+    "levels_times_3m": 988,
+    "osm_height": 413
+  },
+  "json_bytes": 65744933,
+  "gzip_bytes": 8135295,
+  "sha256": "dca356e66b6d2de630c74aeca0d6876d76f71106115b95a663c248c9d6352bf5",
+  "processing": {
+    "context": "Continuous rectangular map context; no clipping by administrative district. Administrative boundary remains a separate layer. The entire previous region is retained.",
+    "coordinate_rounding_decimal_places": 6,
+    "precision_grid_degrees": 1e-06,
+    "invalid_input_geometries_repaired": 42,
+    "clipped_to_rectangular_extent": 697,
+    "all_output_geometries_valid": true,
+    "incomplete_multipolygon_relations": 0,
+    "preservation_tolerance_degrees": 1.5e-06,
+    "preservation_tolerance_reason": "Decimal grid clipping may shift a border endpoint by under 0.2 m.",
+    "preservation_unions": 0,
+    "restored_prior_features_if_absent_after_relation_deduplication": 0
+  },
+  "notice": "Community OSM plus attributed remote-sensing/AI footprint data. Buildings are not field-verified. Air stations, observations, forecasts, and decision algorithms are unchanged. 2.5D visual scene. OSM numeric heights and floor-derived heights keep their original methods; all added AI footprints use an explicitly illustrative 8 m height. The rectangular context includes areas beyond Tianxin. The unchanged OSM administrative line is not an authoritative legal boundary.",
+  "updated": "2026-10-04",
+  "licenses": [
+    {
+      "source": "Original OSM features",
+      "license": "ODbL 1.0",
+      "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+    },
+    {
+      "source": "Added East Asian building footprints",
+      "license": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "new_building_source": {
+    "name": "East Asian buildings, through Overture Maps Foundation",
+    "dataset": "doi:10.5281/zenodo.8174931",
+    "doi": "10.5281/zenodo.8174931",
+    "url": "https://zenodo.org/records/8174931",
+    "overtureRelease": "2026-09-23.1",
+    "overtureCatalogUrl": "https://stac.overturemaps.org/2026-09-23.1/buildings/building/collection.json",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "authors": [
+      "Qian Shi",
+      "Jiajun Zhu",
+      "Zhengyu Liu",
+      "Haonan Guo",
+      "Mengxi Liu",
+      "Zihong Liu",
+      "Xiaoping Liu"
+    ],
+    "originalPublicationDate": "2023-07-22",
+    "retrieved": "2026-10-04",
+    "originalRecordDescription": "We generate a high-quality and complete vector data of buildings in East Asian regions, including China, Japan, North Korea, South Korea and Mongolia, filling the gaps in the existing public buildings data.",
+    "originalRecordLicense": {
+      "id": "cc-by-4.0"
+    },
+    "footprintMethod": "Remote sensing / machine learning building footprint extraction",
+    "limitations": [
+      "AI-derived footprints can contain omissions, false positives, merges, and positional error.",
+      "No per-building verification or measured positional accuracy is claimed.",
+      "No usable source confidence was present in the selected input records.",
+      "Publication, Overture release, and retrieval dates are not imagery acquisition dates.",
+      "The selected records have no measured height or floor count. Added 8 m heights are illustrative only."
+    ],
+    "modifications": [
+      "Selected only this DOI source from the Overture extraction.",
+      "Clipped to the existing display rectangle; removed final areas below 20 square metres.",
+      "Snapped to a six-decimal WGS84 grid using topology-preserving valid-output precision.",
+      "Preserved every previous OSM feature unchanged; rejected substantial OSM footprint overlap."
+    ],
+    "inputFeatureCount": 116180,
+    "selectedSourceCount": 97687,
+    "acceptedCount": 90621,
+    "inputSha256": "2cd331464960e74c42f07e9e0c65632d253ed63abc15a357538e447812083295",
+    "inputBytes": 70463988
+  },
+  "oldCounts": {
+    "water": 1055,
+    "green": 1780,
+    "building": 19545,
+    "landuse": 3431,
+    "waterway": 112,
+    "road": 13521
+  },
+  "newCounts": {
+    "water": 1055,
+    "green": 1780,
+    "building": 110166,
+    "landuse": 3431,
+    "waterway": 112,
+    "road": 13521
+  },
+  "addedCounts": {
+    "building": 90621
+  },
+  "countsByZone": {
+    "yanghu": {
+      "counts": {
+        "water": 42,
+        "landuse": 145,
+        "building": 4364,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "heightMethods": {
+        "levels_times_3m": 629,
+        "illustrative_8m": 3722,
+        "osm_height": 13
+      },
+      "osmBuildings": 1790,
+      "overtureAdded": 2574,
+      "buildings": 4364,
+      "knownHeightCount": 13,
+      "inferredFromLevelsCount": 629,
+      "illustrativeHeightCount": 3722,
+      "heightOrLevelsRatio": 0.14711274060494958,
+      "illustrativeHeightRatio": 0.8528872593950504,
+      "total": 6076,
+      "before": {
+        "water": 42,
+        "landuse": 145,
+        "building": 1790,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "after": {
+        "water": 42,
+        "landuse": 145,
+        "building": 4364,
+        "green": 188,
+        "road": 1330,
+        "waterway": 7
+      },
+      "beforeBuildings": 1790,
+      "newBuildings": 2574
+    },
+    "north": {
+      "counts": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 41783,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "heightMethods": {
+        "illustrative_8m": 41065,
+        "levels_times_3m": 318,
+        "osm_height": 400
+      },
+      "osmBuildings": 14078,
+      "overtureAdded": 27705,
+      "buildings": 41783,
+      "knownHeightCount": 400,
+      "inferredFromLevelsCount": 318,
+      "illustrativeHeightCount": 41065,
+      "heightOrLevelsRatio": 0.01718402220998971,
+      "illustrativeHeightRatio": 0.9828159777900103,
+      "total": 50270,
+      "before": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 14078,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "after": {
+        "landuse": 1453,
+        "green": 678,
+        "building": 41783,
+        "water": 88,
+        "road": 6252,
+        "waterway": 16
+      },
+      "beforeBuildings": 14078,
+      "newBuildings": 27705
+    },
+    "central": {
+      "counts": {
+        "water": 182,
+        "building": 25863,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "heightMethods": {
+        "illustrative_8m": 25838,
+        "levels_times_3m": 25
+      },
+      "osmBuildings": 1743,
+      "overtureAdded": 24120,
+      "buildings": 25863,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 25,
+      "illustrativeHeightCount": 25838,
+      "heightOrLevelsRatio": 0.0009666318679194216,
+      "illustrativeHeightRatio": 0.9990333681320805,
+      "total": 29517,
+      "before": {
+        "water": 182,
+        "building": 1743,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "after": {
+        "water": 182,
+        "building": 25863,
+        "green": 332,
+        "landuse": 725,
+        "road": 2403,
+        "waterway": 12
+      },
+      "beforeBuildings": 1743,
+      "newBuildings": 24120
+    },
+    "south": {
+      "counts": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 10726,
+        "landuse": 314
+      },
+      "heightMethods": {
+        "illustrative_8m": 10725,
+        "levels_times_3m": 1
+      },
+      "osmBuildings": 234,
+      "overtureAdded": 10492,
+      "buildings": 10726,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 1,
+      "illustrativeHeightCount": 10725,
+      "heightOrLevelsRatio": 9.323140033563304e-05,
+      "illustrativeHeightRatio": 0.9999067685996643,
+      "total": 11945,
+      "before": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 234,
+        "landuse": 314
+      },
+      "after": {
+        "water": 141,
+        "waterway": 17,
+        "road": 652,
+        "green": 95,
+        "building": 10726,
+        "landuse": 314
+      },
+      "beforeBuildings": 234,
+      "newBuildings": 10492
+    },
+    "east": {
+      "counts": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 27430,
+        "road": 2884,
+        "waterway": 60
+      },
+      "heightMethods": {
+        "illustrative_8m": 27415,
+        "levels_times_3m": 15
+      },
+      "osmBuildings": 1700,
+      "overtureAdded": 25730,
+      "buildings": 27430,
+      "knownHeightCount": 0,
+      "inferredFromLevelsCount": 15,
+      "illustrativeHeightCount": 27415,
+      "heightOrLevelsRatio": 0.0005468465184104995,
+      "illustrativeHeightRatio": 0.9994531534815895,
+      "total": 32257,
+      "before": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 1700,
+        "road": 2884,
+        "waterway": 60
+      },
+      "after": {
+        "green": 487,
+        "water": 602,
+        "landuse": 794,
+        "building": 27430,
+        "road": 2884,
+        "waterway": 60
+      },
+      "beforeBuildings": 1700,
+      "newBuildings": 25730
+    }
+  },
+  "enrichment": {
+    "method": "OSM priority + STRtree footprint overlap checks",
+    "aiOverlapThreshold": 0.2,
+    "osmOverlapThreshold": 0.5,
+    "minimumFinalAreaM2": 20.0,
+    "processingCounters": {
+      "ignored_non_east_asian_source": 18493,
+      "east_asian_input": 97687,
+      "accepted": 90621,
+      "below_20m2_after_clipping_and_rounding": 6311,
+      "clipped_to_bounds": 247,
+      "skipped_osm_overlap": 749,
+      "empty_after_clipping_or_rounding": 6
+    },
+    "baselineGeographySha256": "fd1947de544e303c3ef1b9f77021835247e15fe30194d7ab838275050294a3cf",
+    "originalFeaturesPreserved": 39444,
+    "originalFeaturesChanged": 0,
+    "originalFeaturesRemoved": 0,
+    "reproducibleScript": "web/scripts/merge-city-buildings-v52.py"
+  },
+  "license_note": "The legacy license/license_url fields describe the preserved OSM source only. The added footprint dataset and its attribution/license are listed separately in licenses and new_building_source.",
+  "prior_coverage_metadata": {
+    "preservation": {
+      "old_feature_total": 16723,
+      "preserved_old_feature_ids": 16723,
+      "lost_old_feature_ids": [],
+      "prior_geometry_coverage_failures": [],
+      "prior_bbox_fully_contained": true,
+      "old_bbox": [
+        112.912,
+        27.962044,
+        113.039773,
+        28.206118
+      ]
+    },
+    "new_feature_ids": 22721,
+    "east_of_longitude": 113.04,
+    "east_feature_total": 6631,
+    "east_feature_counts": {
+      "green": 497,
+      "water": 602,
+      "building": 1713,
+      "landuse": 811,
+      "road": 2944,
+      "waterway": 64
+    },
+    "new_east_feature_total": 6617,
+    "new_east_feature_counts": {
+      "water": 602,
+      "building": 1713,
+      "landuse": 811,
+      "green": 493,
+      "road": 2934,
+      "waterway": 64
+    },
+    "coverage": [
+      {
+        "band": "south",
+        "bbox": [
+          113.04,
+          27.955,
+          113.11,
+          28.04
+        ],
+        "east_feature_counts": {
+          "green": 49,
+          "water": 221,
+          "road": 191,
+          "waterway": 14,
+          "landuse": 70,
+          "building": 162
+        }
+      },
+      {
+        "band": "central",
+        "bbox": [
+          113.04,
+          28.04,
+          113.11,
+          28.12
+        ],
+        "east_feature_counts": {
+          "green": 140,
+          "water": 244,
+          "landuse": 246,
+          "road": 633,
+          "building": 221,
+          "waterway": 13
+        }
+      },
+      {
+        "band": "north",
+        "bbox": [
+          113.04,
+          28.12,
+          113.11,
+          28.21
+        ],
+        "east_feature_counts": {
+          "water": 140,
+          "building": 1330,
+          "green": 318,
+          "road": 2169,
+          "landuse": 508,
+          "waterway": 39
+        }
+      }
+    ],
+    "notice": "Historical V4 OSM-only extension statistics, not the enriched V5.2 totals. Current counts use the separately documented feature-midpoint classification."
+  }
+}
